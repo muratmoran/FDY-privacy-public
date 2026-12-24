@@ -1,0 +1,5 @@
+model,concealed_site,response_site,status,invariant,states,rules,runtime_s,state_bits
+paired_safe,0,0,pass,,9,8,0.1,456
+paired_concealed_only,1,0,pass,,9,8,0.1,456
+paired_response_only,0,1,fail,same-user world preserves unlinkability,8,7,0.1,456
+paired_leaky,1,1,fail,same-user world preserves unlinkability,8,7,0.1,456

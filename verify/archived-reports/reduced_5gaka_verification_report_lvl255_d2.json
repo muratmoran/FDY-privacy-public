@@ -1,0 +1,3878 @@
+{
+  "args": {
+    "alpha_values": "0.35,0.40,0.45,0.50,0.55,0.60,0.65,0.70",
+    "levels": 255,
+    "response_max": 40,
+    "response_min": 20,
+    "response_step": 1,
+    "sigma_decimals": 2,
+    "skip_run": false,
+    "skip_sensitivity": false,
+    "skip_snapshot": false
+  },
+  "checks": [
+    {
+      "detail": "trace contains both worlds",
+      "name": "trace: worlds present",
+      "passed": true,
+      "values": {
+        "worlds": [
+          "different_user",
+          "same_user"
+        ]
+      }
+    },
+    {
+      "detail": "each world has the fixed 10-step reduced trace",
+      "name": "trace:same_user: length",
+      "passed": true,
+      "values": {
+        "actual": 10
+      }
+    },
+    {
+      "detail": "step numbers are contiguous from 1 to 10",
+      "name": "trace:same_user: step numbers",
+      "passed": true,
+      "values": {
+        "actual": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "detail": "step names match the reduced two-session schedule",
+      "name": "trace:same_user: step names",
+      "passed": true,
+      "values": {
+        "actual": [
+          "s1_public_concealed_id",
+          "s1_leak_concealed_id",
+          "s1_public_challenge",
+          "s1_leak_response",
+          "s1_public_response",
+          "s2_public_concealed_id",
+          "s2_leak_concealed_id",
+          "s2_public_challenge",
+          "s2_leak_response",
+          "s2_public_response"
+        ]
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:same_user:step1: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:same_user:step1: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:same_user:step1: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:same_user:step1: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:same_user:step2: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:same_user:step2: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:same_user:step2: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:same_user:step2: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:same_user:step3: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:same_user:step3: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:same_user:step3: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:same_user:step3: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:same_user:step4: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:same_user:step4: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:same_user:step4: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:same_user:step4: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:same_user:step5: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:same_user:step5: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:same_user:step5: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:same_user:step5: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:same_user:step6: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:same_user:step6: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:same_user:step6: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:same_user:step6: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:same_user:step7: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:same_user:step7: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:same_user:step7: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:same_user:step7: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:same_user:step8: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:same_user:step8: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:same_user:step8: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:same_user:step8: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:same_user:step9: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:same_user:step9: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:same_user:step9: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:same_user:step9: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:same_user:step10: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:same_user:step10: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:same_user:step10: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:same_user:step10: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "detail": "a first threshold-crossing step is present",
+      "name": "trace:same_user: first failure exists",
+      "passed": true,
+      "values": {
+        "step": "s2_leak_response"
+      }
+    },
+    {
+      "detail": "first failure occurs at target response leakage",
+      "name": "trace:same_user: first failure location",
+      "passed": true,
+      "values": {
+        "actual": "s2_leak_response"
+      }
+    },
+    {
+      "detail": "concealed-only target leakage does not cross the default threshold",
+      "name": "trace:same_user: concealed remains above alpha",
+      "passed": true,
+      "values": {
+        "mu_alt": 0.784
+      }
+    },
+    {
+      "detail": "response leakage is the first default one-session witness",
+      "name": "trace:same_user: response crosses alpha",
+      "passed": true,
+      "values": {
+        "mu_alt": 0.351874
+      }
+    },
+    {
+      "detail": "each world has the fixed 10-step reduced trace",
+      "name": "trace:different_user: length",
+      "passed": true,
+      "values": {
+        "actual": 10
+      }
+    },
+    {
+      "detail": "step numbers are contiguous from 1 to 10",
+      "name": "trace:different_user: step numbers",
+      "passed": true,
+      "values": {
+        "actual": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "detail": "step names match the reduced two-session schedule",
+      "name": "trace:different_user: step names",
+      "passed": true,
+      "values": {
+        "actual": [
+          "s1_public_concealed_id",
+          "s1_leak_concealed_id",
+          "s1_public_challenge",
+          "s1_leak_response",
+          "s1_public_response",
+          "s2_public_concealed_id",
+          "s2_leak_concealed_id",
+          "s2_public_challenge",
+          "s2_leak_response",
+          "s2_public_response"
+        ]
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:different_user:step1: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:different_user:step1: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:different_user:step1: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:different_user:step1: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:different_user:step2: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:different_user:step2: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:different_user:step2: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:different_user:step2: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:different_user:step3: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:different_user:step3: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:different_user:step3: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:different_user:step3: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:different_user:step4: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:different_user:step4: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:different_user:step4: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:different_user:step4: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:different_user:step5: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:different_user:step5: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:different_user:step5: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:different_user:step5: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:different_user:step6: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:different_user:step6: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:different_user:step6: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:different_user:step6: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:different_user:step7: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:different_user:step7: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:different_user:step7: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:different_user:step7: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:different_user:step8: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:different_user:step8: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:different_user:step8: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:different_user:step8: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:different_user:step9: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:different_user:step9: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:different_user:step9: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:different_user:step9: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "trace:different_user:step10: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "trace:different_user:step10: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "trace:different_user:step10: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "trace:different_user:step10: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "detail": "a first threshold-crossing step is present",
+      "name": "trace:different_user: first failure exists",
+      "passed": true,
+      "values": {
+        "step": "s2_leak_response"
+      }
+    },
+    {
+      "detail": "first failure occurs at target response leakage",
+      "name": "trace:different_user: first failure location",
+      "passed": true,
+      "values": {
+        "actual": "s2_leak_response"
+      }
+    },
+    {
+      "detail": "concealed-only target leakage does not cross the default threshold",
+      "name": "trace:different_user: concealed remains above alpha",
+      "passed": true,
+      "values": {
+        "mu_alt": 0.784
+      }
+    },
+    {
+      "detail": "response leakage is the first default one-session witness",
+      "name": "trace:different_user: response crosses alpha",
+      "passed": true,
+      "values": {
+        "mu_alt": 0.351874
+      }
+    },
+    {
+      "detail": "trace starts from the fully ambiguous target-session prior",
+      "name": "transitions:same_user: initial target symmetry",
+      "passed": true,
+      "values": {}
+    },
+    {
+      "detail": "only the intended state components change at this step",
+      "name": "transitions:same_user:s1_leak_concealed_id",
+      "passed": true,
+      "values": {
+        "changed": [
+          "anchor_concealed_mean",
+          "anchor_concealed_sigma"
+        ],
+        "expected": [
+          "anchor_concealed_mean",
+          "anchor_concealed_sigma"
+        ]
+      }
+    },
+    {
+      "detail": "only the intended state components change at this step",
+      "name": "transitions:same_user:s1_public_challenge",
+      "passed": true,
+      "values": {
+        "changed": [],
+        "expected": []
+      }
+    },
+    {
+      "detail": "only the intended state components change at this step",
+      "name": "transitions:same_user:s1_leak_response",
+      "passed": true,
+      "values": {
+        "changed": [
+          "anchor_response_mean",
+          "anchor_response_sigma"
+        ],
+        "expected": [
+          "anchor_response_mean",
+          "anchor_response_sigma"
+        ]
+      }
+    },
+    {
+      "detail": "only the intended state components change at this step",
+      "name": "transitions:same_user:s1_public_response",
+      "passed": true,
+      "values": {
+        "changed": [],
+        "expected": []
+      }
+    },
+    {
+      "detail": "only the intended state components change at this step",
+      "name": "transitions:same_user:s2_public_concealed_id",
+      "passed": true,
+      "values": {
+        "changed": [],
+        "expected": []
+      }
+    },
+    {
+      "detail": "only the intended state components change at this step",
+      "name": "transitions:same_user:s2_leak_concealed_id",
+      "passed": true,
+      "values": {
+        "changed": [
+          "mu_ue_b",
+          "target_concealed_mean",
+          "target_concealed_sigma"
+        ],
+        "expected": [
+          "mu_ue_b",
+          "target_concealed_mean",
+          "target_concealed_sigma"
+        ]
+      }
+    },
+    {
+      "detail": "only the intended state components change at this step",
+      "name": "transitions:same_user:s2_public_challenge",
+      "passed": true,
+      "values": {
+        "changed": [],
+        "expected": []
+      }
+    },
+    {
+      "detail": "only the intended state components change at this step",
+      "name": "transitions:same_user:s2_leak_response",
+      "passed": true,
+      "values": {
+        "changed": [
+          "a_eff",
+          "a_norm",
+          "h_priv",
+          "mu_ue_b",
+          "target_response_mean",
+          "target_response_sigma",
+          "unlinkable"
+        ],
+        "expected": [
+          "a_eff",
+          "a_norm",
+          "h_priv",
+          "mu_ue_b",
+          "target_response_mean",
+          "target_response_sigma",
+          "unlinkable"
+        ]
+      }
+    },
+    {
+      "detail": "only the intended state components change at this step",
+      "name": "transitions:same_user:s2_public_response",
+      "passed": true,
+      "values": {
+        "changed": [],
+        "expected": []
+      }
+    },
+    {
+      "detail": "trace starts from the fully ambiguous target-session prior",
+      "name": "transitions:different_user: initial target symmetry",
+      "passed": true,
+      "values": {}
+    },
+    {
+      "detail": "only the intended state components change at this step",
+      "name": "transitions:different_user:s1_leak_concealed_id",
+      "passed": true,
+      "values": {
+        "changed": [
+          "anchor_concealed_mean",
+          "anchor_concealed_sigma"
+        ],
+        "expected": [
+          "anchor_concealed_mean",
+          "anchor_concealed_sigma"
+        ]
+      }
+    },
+    {
+      "detail": "only the intended state components change at this step",
+      "name": "transitions:different_user:s1_public_challenge",
+      "passed": true,
+      "values": {
+        "changed": [],
+        "expected": []
+      }
+    },
+    {
+      "detail": "only the intended state components change at this step",
+      "name": "transitions:different_user:s1_leak_response",
+      "passed": true,
+      "values": {
+        "changed": [
+          "anchor_response_mean",
+          "anchor_response_sigma"
+        ],
+        "expected": [
+          "anchor_response_mean",
+          "anchor_response_sigma"
+        ]
+      }
+    },
+    {
+      "detail": "only the intended state components change at this step",
+      "name": "transitions:different_user:s1_public_response",
+      "passed": true,
+      "values": {
+        "changed": [],
+        "expected": []
+      }
+    },
+    {
+      "detail": "only the intended state components change at this step",
+      "name": "transitions:different_user:s2_public_concealed_id",
+      "passed": true,
+      "values": {
+        "changed": [],
+        "expected": []
+      }
+    },
+    {
+      "detail": "only the intended state components change at this step",
+      "name": "transitions:different_user:s2_leak_concealed_id",
+      "passed": true,
+      "values": {
+        "changed": [
+          "mu_ue_a",
+          "target_concealed_mean",
+          "target_concealed_sigma"
+        ],
+        "expected": [
+          "mu_ue_a",
+          "target_concealed_mean",
+          "target_concealed_sigma"
+        ]
+      }
+    },
+    {
+      "detail": "only the intended state components change at this step",
+      "name": "transitions:different_user:s2_public_challenge",
+      "passed": true,
+      "values": {
+        "changed": [],
+        "expected": []
+      }
+    },
+    {
+      "detail": "only the intended state components change at this step",
+      "name": "transitions:different_user:s2_leak_response",
+      "passed": true,
+      "values": {
+        "changed": [
+          "a_eff",
+          "a_norm",
+          "h_priv",
+          "mu_ue_a",
+          "target_response_mean",
+          "target_response_sigma",
+          "unlinkable"
+        ],
+        "expected": [
+          "a_eff",
+          "a_norm",
+          "h_priv",
+          "mu_ue_a",
+          "target_response_mean",
+          "target_response_sigma",
+          "unlinkable"
+        ]
+      }
+    },
+    {
+      "detail": "only the intended state components change at this step",
+      "name": "transitions:different_user:s2_public_response",
+      "passed": true,
+      "values": {
+        "changed": [],
+        "expected": []
+      }
+    },
+    {
+      "detail": "summary contains public-only and leaky rows for both worlds",
+      "name": "summary: expected rows",
+      "passed": true,
+      "values": {
+        "rows": [
+          [
+            "different_user",
+            "leaky"
+          ],
+          [
+            "different_user",
+            "public_only"
+          ],
+          [
+            "same_user",
+            "leaky"
+          ],
+          [
+            "same_user",
+            "public_only"
+          ]
+        ]
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "summary:same_user:public_only: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "summary:same_user:public_only: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "summary:same_user:public_only: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "summary:same_user:public_only: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "summary:same_user:leaky: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "summary:same_user:leaky: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "summary:same_user:leaky: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "summary:same_user:leaky: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "summary:different_user:public_only: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "summary:different_user:public_only: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "summary:different_user:public_only: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "summary:different_user:public_only: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "summary:different_user:leaky: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "summary:different_user:leaky: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "summary:different_user:leaky: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "summary:different_user:leaky: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "detail": "public-only mode keeps both candidates fully plausible in both worlds",
+      "name": "summary: public-only fully ambiguous",
+      "passed": true,
+      "values": {}
+    },
+    {
+      "detail": "same-user and different-user leaky summaries are mirror images",
+      "name": "summary: leaky mirror symmetry",
+      "passed": true,
+      "values": {
+        "diff": [
+          0.351874,
+          1.0
+        ],
+        "same": [
+          1.0,
+          0.351874
+        ]
+      }
+    },
+    {
+      "detail": "default leaky mode crosses the threshold in both worlds",
+      "name": "summary: leaky threshold crossed",
+      "passed": true,
+      "values": {
+        "diff_mu_alt": 0.351874,
+        "same_mu_alt": 0.351874
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "ablation_summary:same_user:public_only: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "ablation_summary:same_user:public_only: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "ablation_summary:same_user:public_only: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "ablation_summary:same_user:public_only: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "ablation_budget:same_user:public_only: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "ablation_budget:same_user:public_only: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "ablation_budget:same_user:public_only: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "ablation_budget:same_user:public_only: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "ablation_summary:same_user:concealed_only: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "ablation_summary:same_user:concealed_only: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "ablation_summary:same_user:concealed_only: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "ablation_summary:same_user:concealed_only: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "ablation_budget:same_user:concealed_only: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "ablation_budget:same_user:concealed_only: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "ablation_budget:same_user:concealed_only: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "ablation_budget:same_user:concealed_only: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "ablation_summary:same_user:response_only: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "ablation_summary:same_user:response_only: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "ablation_summary:same_user:response_only: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "ablation_summary:same_user:response_only: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "ablation_budget:same_user:response_only: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "ablation_budget:same_user:response_only: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "ablation_budget:same_user:response_only: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "ablation_budget:same_user:response_only: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "ablation_summary:same_user:both: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "ablation_summary:same_user:both: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "ablation_summary:same_user:both: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "ablation_summary:same_user:both: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "ablation_budget:same_user:both: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "ablation_budget:same_user:both: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "ablation_budget:same_user:both: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "ablation_budget:same_user:both: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "ablation_summary:different_user:public_only: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "ablation_summary:different_user:public_only: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "ablation_summary:different_user:public_only: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "ablation_summary:different_user:public_only: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "ablation_budget:different_user:public_only: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "ablation_budget:different_user:public_only: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "ablation_budget:different_user:public_only: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "ablation_budget:different_user:public_only: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "ablation_summary:different_user:concealed_only: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "ablation_summary:different_user:concealed_only: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "ablation_summary:different_user:concealed_only: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "ablation_summary:different_user:concealed_only: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "ablation_budget:different_user:concealed_only: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "ablation_budget:different_user:concealed_only: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "ablation_budget:different_user:concealed_only: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "ablation_budget:different_user:concealed_only: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "ablation_summary:different_user:response_only: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "ablation_summary:different_user:response_only: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "ablation_summary:different_user:response_only: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "ablation_summary:different_user:response_only: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "ablation_budget:different_user:response_only: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "ablation_budget:different_user:response_only: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "ablation_budget:different_user:response_only: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "ablation_budget:different_user:response_only: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "ablation_summary:different_user:both: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "ablation_summary:different_user:both: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "ablation_summary:different_user:both: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "ablation_summary:different_user:both: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "detail": "reported support size matches alpha-cut support",
+      "name": "ablation_budget:different_user:both: a_eff",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "reported Hartley value matches support size",
+      "name": "ablation_budget:different_user:both: h_priv",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "reported normalized anonymity matches support size",
+      "name": "ablation_budget:different_user:both: a_norm",
+      "passed": true,
+      "values": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "detail": "unlinkability bit matches support threshold",
+      "name": "ablation_budget:different_user:both: unlinkable",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "detail": "ablation summaries are world-symmetric",
+      "name": "ablation_summary:public_only: mirror symmetry",
+      "passed": true,
+      "values": {}
+    },
+    {
+      "detail": "ablation summaries are world-symmetric",
+      "name": "ablation_summary:concealed_only: mirror symmetry",
+      "passed": true,
+      "values": {}
+    },
+    {
+      "detail": "ablation summaries are world-symmetric",
+      "name": "ablation_summary:response_only: mirror symmetry",
+      "passed": true,
+      "values": {}
+    },
+    {
+      "detail": "ablation summaries are world-symmetric",
+      "name": "ablation_summary:both: mirror symmetry",
+      "passed": true,
+      "values": {}
+    },
+    {
+      "detail": "default calibration orders site severity as public > concealed > response > both",
+      "name": "ablation_summary: severity ordering",
+      "passed": true,
+      "values": {
+        "values": {
+          "both": 0.351874,
+          "concealed_only": 0.784,
+          "public_only": 1.0,
+          "response_only": 0.448819
+        }
+      }
+    },
+    {
+      "detail": "default ablation verdict matches the intended reduced-model behaviour",
+      "name": "ablation_summary:public_only: expected verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "default ablation verdict matches the intended reduced-model behaviour",
+      "name": "ablation_summary:concealed_only: expected verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "default ablation verdict matches the intended reduced-model behaviour",
+      "name": "ablation_summary:response_only: expected verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "detail": "default ablation verdict matches the intended reduced-model behaviour",
+      "name": "ablation_summary:both: expected verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "detail": "default ablation budget matches the intended reduced-model behaviour",
+      "name": "ablation_budget:public_only: expected tau_priv",
+      "passed": true,
+      "values": {
+        "actual": -1,
+        "expected": -1
+      }
+    },
+    {
+      "detail": "default ablation budget matches the intended reduced-model behaviour",
+      "name": "ablation_budget:concealed_only: expected tau_priv",
+      "passed": true,
+      "values": {
+        "actual": 3,
+        "expected": 3
+      }
+    },
+    {
+      "detail": "default ablation budget matches the intended reduced-model behaviour",
+      "name": "ablation_budget:response_only: expected tau_priv",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "default ablation budget matches the intended reduced-model behaviour",
+      "name": "ablation_budget:both: expected tau_priv",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "detail": "final trace row matches the leaky summary row",
+      "name": "cross:same_user: trace matches leaky summary",
+      "passed": true,
+      "values": {}
+    },
+    {
+      "detail": "leaky summary agrees with the both-sites ablation row",
+      "name": "cross:same_user: leaky equals both ablation",
+      "passed": true,
+      "values": {}
+    },
+    {
+      "detail": "final trace row matches the leaky summary row",
+      "name": "cross:different_user: trace matches leaky summary",
+      "passed": true,
+      "values": {}
+    },
+    {
+      "detail": "leaky summary agrees with the both-sites ablation row",
+      "name": "cross:different_user: leaky equals both ablation",
+      "passed": true,
+      "values": {}
+    },
+    {
+      "detail": "paired Murphi summary contains all four reduced modes",
+      "name": "murphi: expected models",
+      "passed": true,
+      "values": {
+        "models": [
+          "paired_concealed_only",
+          "paired_leaky",
+          "paired_response_only",
+          "paired_safe"
+        ]
+      }
+    },
+    {
+      "detail": "Murphi status matches the expected reduced verdict",
+      "name": "murphi:paired_safe: status",
+      "passed": true,
+      "values": {
+        "actual": "pass",
+        "expected": "pass"
+      }
+    },
+    {
+      "detail": "Murphi invariant field matches the expected reduced verdict",
+      "name": "murphi:paired_safe: invariant",
+      "passed": true,
+      "values": {
+        "actual": "",
+        "expected": ""
+      }
+    },
+    {
+      "detail": "Murphi exploration size matches the fixed reduced schedule",
+      "name": "murphi:paired_safe: state/rule counts",
+      "passed": true,
+      "values": {
+        "actual": [
+          9,
+          8
+        ],
+        "expected": [
+          9,
+          8
+        ]
+      }
+    },
+    {
+      "detail": "Murphi runtime and encoded state size are positive",
+      "name": "murphi:paired_safe: runtime/statebits",
+      "passed": true,
+      "values": {
+        "runtime_s": 0.1,
+        "state_bits": 456
+      }
+    },
+    {
+      "detail": "Murphi pass/fail agrees with the same-user standalone ablation verdict",
+      "name": "murphi:paired_safe: standalone agreement",
+      "passed": true,
+      "values": {
+        "murphi_status": "pass",
+        "standalone_unlinkable": 1
+      }
+    },
+    {
+      "detail": "Murphi status matches the expected reduced verdict",
+      "name": "murphi:paired_concealed_only: status",
+      "passed": true,
+      "values": {
+        "actual": "pass",
+        "expected": "pass"
+      }
+    },
+    {
+      "detail": "Murphi invariant field matches the expected reduced verdict",
+      "name": "murphi:paired_concealed_only: invariant",
+      "passed": true,
+      "values": {
+        "actual": "",
+        "expected": ""
+      }
+    },
+    {
+      "detail": "Murphi exploration size matches the fixed reduced schedule",
+      "name": "murphi:paired_concealed_only: state/rule counts",
+      "passed": true,
+      "values": {
+        "actual": [
+          9,
+          8
+        ],
+        "expected": [
+          9,
+          8
+        ]
+      }
+    },
+    {
+      "detail": "Murphi runtime and encoded state size are positive",
+      "name": "murphi:paired_concealed_only: runtime/statebits",
+      "passed": true,
+      "values": {
+        "runtime_s": 0.1,
+        "state_bits": 456
+      }
+    },
+    {
+      "detail": "Murphi pass/fail agrees with the same-user standalone ablation verdict",
+      "name": "murphi:paired_concealed_only: standalone agreement",
+      "passed": true,
+      "values": {
+        "murphi_status": "pass",
+        "standalone_unlinkable": 1
+      }
+    },
+    {
+      "detail": "Murphi status matches the expected reduced verdict",
+      "name": "murphi:paired_response_only: status",
+      "passed": true,
+      "values": {
+        "actual": "fail",
+        "expected": "fail"
+      }
+    },
+    {
+      "detail": "Murphi invariant field matches the expected reduced verdict",
+      "name": "murphi:paired_response_only: invariant",
+      "passed": true,
+      "values": {
+        "actual": "same-user world preserves unlinkability",
+        "expected": "same-user world preserves unlinkability"
+      }
+    },
+    {
+      "detail": "Murphi exploration size matches the fixed reduced schedule",
+      "name": "murphi:paired_response_only: state/rule counts",
+      "passed": true,
+      "values": {
+        "actual": [
+          8,
+          7
+        ],
+        "expected": [
+          8,
+          7
+        ]
+      }
+    },
+    {
+      "detail": "Murphi runtime and encoded state size are positive",
+      "name": "murphi:paired_response_only: runtime/statebits",
+      "passed": true,
+      "values": {
+        "runtime_s": 0.1,
+        "state_bits": 456
+      }
+    },
+    {
+      "detail": "Murphi pass/fail agrees with the same-user standalone ablation verdict",
+      "name": "murphi:paired_response_only: standalone agreement",
+      "passed": true,
+      "values": {
+        "murphi_status": "fail",
+        "standalone_unlinkable": 0
+      }
+    },
+    {
+      "detail": "Murphi status matches the expected reduced verdict",
+      "name": "murphi:paired_leaky: status",
+      "passed": true,
+      "values": {
+        "actual": "fail",
+        "expected": "fail"
+      }
+    },
+    {
+      "detail": "Murphi invariant field matches the expected reduced verdict",
+      "name": "murphi:paired_leaky: invariant",
+      "passed": true,
+      "values": {
+        "actual": "same-user world preserves unlinkability",
+        "expected": "same-user world preserves unlinkability"
+      }
+    },
+    {
+      "detail": "Murphi exploration size matches the fixed reduced schedule",
+      "name": "murphi:paired_leaky: state/rule counts",
+      "passed": true,
+      "values": {
+        "actual": [
+          8,
+          7
+        ],
+        "expected": [
+          8,
+          7
+        ]
+      }
+    },
+    {
+      "detail": "Murphi runtime and encoded state size are positive",
+      "name": "murphi:paired_leaky: runtime/statebits",
+      "passed": true,
+      "values": {
+        "runtime_s": 0.1,
+        "state_bits": 456
+      }
+    },
+    {
+      "detail": "Murphi pass/fail agrees with the same-user standalone ablation verdict",
+      "name": "murphi:paired_leaky: standalone agreement",
+      "passed": true,
+      "values": {
+        "murphi_status": "fail",
+        "standalone_unlinkable": 0
+      }
+    },
+    {
+      "detail": "default summary row matches the frozen regression snapshot",
+      "name": "snapshot:summary:different_user|leaky",
+      "passed": true,
+      "values": {
+        "actual": {
+          "a_eff": 1,
+          "mu_ue_a": 0.351874,
+          "mu_ue_b": 1.0,
+          "unlinkable": 0
+        },
+        "expected": {
+          "a_eff": 1,
+          "mu_ue_a": 0.351874,
+          "mu_ue_b": 1.0,
+          "unlinkable": 0
+        }
+      }
+    },
+    {
+      "detail": "default summary row matches the frozen regression snapshot",
+      "name": "snapshot:summary:different_user|public_only",
+      "passed": true,
+      "values": {
+        "actual": {
+          "a_eff": 2,
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 1.0,
+          "unlinkable": 1
+        },
+        "expected": {
+          "a_eff": 2,
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 1.0,
+          "unlinkable": 1
+        }
+      }
+    },
+    {
+      "detail": "default summary row matches the frozen regression snapshot",
+      "name": "snapshot:summary:same_user|leaky",
+      "passed": true,
+      "values": {
+        "actual": {
+          "a_eff": 1,
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 0.351874,
+          "unlinkable": 0
+        },
+        "expected": {
+          "a_eff": 1,
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 0.351874,
+          "unlinkable": 0
+        }
+      }
+    },
+    {
+      "detail": "default summary row matches the frozen regression snapshot",
+      "name": "snapshot:summary:same_user|public_only",
+      "passed": true,
+      "values": {
+        "actual": {
+          "a_eff": 2,
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 1.0,
+          "unlinkable": 1
+        },
+        "expected": {
+          "a_eff": 2,
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 1.0,
+          "unlinkable": 1
+        }
+      }
+    },
+    {
+      "detail": "default ablation-summary row matches the frozen regression snapshot",
+      "name": "snapshot:ablation_summary:different_user|both",
+      "passed": true,
+      "values": {
+        "actual": {
+          "a_eff": 1,
+          "mu_ue_a": 0.351874,
+          "mu_ue_b": 1.0,
+          "unlinkable": 0
+        },
+        "expected": {
+          "a_eff": 1,
+          "mu_ue_a": 0.351874,
+          "mu_ue_b": 1.0,
+          "unlinkable": 0
+        }
+      }
+    },
+    {
+      "detail": "default ablation-summary row matches the frozen regression snapshot",
+      "name": "snapshot:ablation_summary:different_user|concealed_only",
+      "passed": true,
+      "values": {
+        "actual": {
+          "a_eff": 2,
+          "mu_ue_a": 0.784,
+          "mu_ue_b": 1.0,
+          "unlinkable": 1
+        },
+        "expected": {
+          "a_eff": 2,
+          "mu_ue_a": 0.784,
+          "mu_ue_b": 1.0,
+          "unlinkable": 1
+        }
+      }
+    },
+    {
+      "detail": "default ablation-summary row matches the frozen regression snapshot",
+      "name": "snapshot:ablation_summary:different_user|public_only",
+      "passed": true,
+      "values": {
+        "actual": {
+          "a_eff": 2,
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 1.0,
+          "unlinkable": 1
+        },
+        "expected": {
+          "a_eff": 2,
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 1.0,
+          "unlinkable": 1
+        }
+      }
+    },
+    {
+      "detail": "default ablation-summary row matches the frozen regression snapshot",
+      "name": "snapshot:ablation_summary:different_user|response_only",
+      "passed": true,
+      "values": {
+        "actual": {
+          "a_eff": 1,
+          "mu_ue_a": 0.448819,
+          "mu_ue_b": 1.0,
+          "unlinkable": 0
+        },
+        "expected": {
+          "a_eff": 1,
+          "mu_ue_a": 0.448819,
+          "mu_ue_b": 1.0,
+          "unlinkable": 0
+        }
+      }
+    },
+    {
+      "detail": "default ablation-summary row matches the frozen regression snapshot",
+      "name": "snapshot:ablation_summary:same_user|both",
+      "passed": true,
+      "values": {
+        "actual": {
+          "a_eff": 1,
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 0.351874,
+          "unlinkable": 0
+        },
+        "expected": {
+          "a_eff": 1,
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 0.351874,
+          "unlinkable": 0
+        }
+      }
+    },
+    {
+      "detail": "default ablation-summary row matches the frozen regression snapshot",
+      "name": "snapshot:ablation_summary:same_user|concealed_only",
+      "passed": true,
+      "values": {
+        "actual": {
+          "a_eff": 2,
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 0.784,
+          "unlinkable": 1
+        },
+        "expected": {
+          "a_eff": 2,
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 0.784,
+          "unlinkable": 1
+        }
+      }
+    },
+    {
+      "detail": "default ablation-summary row matches the frozen regression snapshot",
+      "name": "snapshot:ablation_summary:same_user|public_only",
+      "passed": true,
+      "values": {
+        "actual": {
+          "a_eff": 2,
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 1.0,
+          "unlinkable": 1
+        },
+        "expected": {
+          "a_eff": 2,
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 1.0,
+          "unlinkable": 1
+        }
+      }
+    },
+    {
+      "detail": "default ablation-summary row matches the frozen regression snapshot",
+      "name": "snapshot:ablation_summary:same_user|response_only",
+      "passed": true,
+      "values": {
+        "actual": {
+          "a_eff": 1,
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 0.448819,
+          "unlinkable": 0
+        },
+        "expected": {
+          "a_eff": 1,
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 0.448819,
+          "unlinkable": 0
+        }
+      }
+    },
+    {
+      "detail": "default ablation-budget row matches the frozen regression snapshot",
+      "name": "snapshot:ablation_budget:different_user|both",
+      "passed": true,
+      "values": {
+        "actual": {
+          "final_session": 1,
+          "tau_priv": 1,
+          "unlinkable_final": 0
+        },
+        "expected": {
+          "final_session": 1,
+          "tau_priv": 1,
+          "unlinkable_final": 0
+        }
+      }
+    },
+    {
+      "detail": "default ablation-budget row matches the frozen regression snapshot",
+      "name": "snapshot:ablation_budget:different_user|concealed_only",
+      "passed": true,
+      "values": {
+        "actual": {
+          "final_session": 3,
+          "tau_priv": 3,
+          "unlinkable_final": 0
+        },
+        "expected": {
+          "final_session": 3,
+          "tau_priv": 3,
+          "unlinkable_final": 0
+        }
+      }
+    },
+    {
+      "detail": "default ablation-budget row matches the frozen regression snapshot",
+      "name": "snapshot:ablation_budget:different_user|public_only",
+      "passed": true,
+      "values": {
+        "actual": {
+          "final_session": 6,
+          "tau_priv": -1,
+          "unlinkable_final": 1
+        },
+        "expected": {
+          "final_session": 6,
+          "tau_priv": -1,
+          "unlinkable_final": 1
+        }
+      }
+    },
+    {
+      "detail": "default ablation-budget row matches the frozen regression snapshot",
+      "name": "snapshot:ablation_budget:different_user|response_only",
+      "passed": true,
+      "values": {
+        "actual": {
+          "final_session": 1,
+          "tau_priv": 1,
+          "unlinkable_final": 0
+        },
+        "expected": {
+          "final_session": 1,
+          "tau_priv": 1,
+          "unlinkable_final": 0
+        }
+      }
+    },
+    {
+      "detail": "default ablation-budget row matches the frozen regression snapshot",
+      "name": "snapshot:ablation_budget:same_user|both",
+      "passed": true,
+      "values": {
+        "actual": {
+          "final_session": 1,
+          "tau_priv": 1,
+          "unlinkable_final": 0
+        },
+        "expected": {
+          "final_session": 1,
+          "tau_priv": 1,
+          "unlinkable_final": 0
+        }
+      }
+    },
+    {
+      "detail": "default ablation-budget row matches the frozen regression snapshot",
+      "name": "snapshot:ablation_budget:same_user|concealed_only",
+      "passed": true,
+      "values": {
+        "actual": {
+          "final_session": 3,
+          "tau_priv": 3,
+          "unlinkable_final": 0
+        },
+        "expected": {
+          "final_session": 3,
+          "tau_priv": 3,
+          "unlinkable_final": 0
+        }
+      }
+    },
+    {
+      "detail": "default ablation-budget row matches the frozen regression snapshot",
+      "name": "snapshot:ablation_budget:same_user|public_only",
+      "passed": true,
+      "values": {
+        "actual": {
+          "final_session": 6,
+          "tau_priv": -1,
+          "unlinkable_final": 1
+        },
+        "expected": {
+          "final_session": 6,
+          "tau_priv": -1,
+          "unlinkable_final": 1
+        }
+      }
+    },
+    {
+      "detail": "default ablation-budget row matches the frozen regression snapshot",
+      "name": "snapshot:ablation_budget:same_user|response_only",
+      "passed": true,
+      "values": {
+        "actual": {
+          "final_session": 1,
+          "tau_priv": 1,
+          "unlinkable_final": 0
+        },
+        "expected": {
+          "final_session": 1,
+          "tau_priv": 1,
+          "unlinkable_final": 0
+        }
+      }
+    },
+    {
+      "detail": "default paired Murphi summary matches the frozen regression snapshot",
+      "name": "snapshot:murphi:paired_concealed_only",
+      "passed": true,
+      "values": {
+        "actual": {
+          "invariant": "",
+          "rules": 8,
+          "states": 9,
+          "status": "pass"
+        },
+        "expected": {
+          "invariant": "",
+          "rules": 8,
+          "states": 9,
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "detail": "default paired Murphi summary matches the frozen regression snapshot",
+      "name": "snapshot:murphi:paired_leaky",
+      "passed": true,
+      "values": {
+        "actual": {
+          "invariant": "same-user world preserves unlinkability",
+          "rules": 7,
+          "states": 8,
+          "status": "fail"
+        },
+        "expected": {
+          "invariant": "same-user world preserves unlinkability",
+          "rules": 7,
+          "states": 8,
+          "status": "fail"
+        }
+      }
+    },
+    {
+      "detail": "default paired Murphi summary matches the frozen regression snapshot",
+      "name": "snapshot:murphi:paired_response_only",
+      "passed": true,
+      "values": {
+        "actual": {
+          "invariant": "same-user world preserves unlinkability",
+          "rules": 7,
+          "states": 8,
+          "status": "fail"
+        },
+        "expected": {
+          "invariant": "same-user world preserves unlinkability",
+          "rules": 7,
+          "states": 8,
+          "status": "fail"
+        }
+      }
+    },
+    {
+      "detail": "default paired Murphi summary matches the frozen regression snapshot",
+      "name": "snapshot:murphi:paired_safe",
+      "passed": true,
+      "values": {
+        "actual": {
+          "invariant": "",
+          "rules": 8,
+          "states": 9,
+          "status": "pass"
+        },
+        "expected": {
+          "invariant": "",
+          "rules": 8,
+          "states": 9,
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "detail": "default trace witness row matches the frozen regression snapshot",
+      "name": "snapshot:trace:different_user|s2_leak_concealed_id",
+      "passed": true,
+      "values": {
+        "actual": {
+          "mu_ue_a": 0.784,
+          "mu_ue_b": 1.0,
+          "unlinkable": 1
+        },
+        "expected": {
+          "mu_ue_a": 0.784,
+          "mu_ue_b": 1.0,
+          "unlinkable": 1
+        }
+      }
+    },
+    {
+      "detail": "default trace witness row matches the frozen regression snapshot",
+      "name": "snapshot:trace:different_user|s2_leak_response",
+      "passed": true,
+      "values": {
+        "actual": {
+          "mu_ue_a": 0.351874,
+          "mu_ue_b": 1.0,
+          "unlinkable": 0
+        },
+        "expected": {
+          "mu_ue_a": 0.351874,
+          "mu_ue_b": 1.0,
+          "unlinkable": 0
+        }
+      }
+    },
+    {
+      "detail": "default trace witness row matches the frozen regression snapshot",
+      "name": "snapshot:trace:same_user|s2_leak_concealed_id",
+      "passed": true,
+      "values": {
+        "actual": {
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 0.784,
+          "unlinkable": 1
+        },
+        "expected": {
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 0.784,
+          "unlinkable": 1
+        }
+      }
+    },
+    {
+      "detail": "default trace witness row matches the frozen regression snapshot",
+      "name": "snapshot:trace:same_user|s2_leak_response",
+      "passed": true,
+      "values": {
+        "actual": {
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 0.351874,
+          "unlinkable": 0
+        },
+        "expected": {
+          "mu_ue_a": 1.0,
+          "mu_ue_b": 0.351874,
+          "unlinkable": 0
+        }
+      }
+    },
+    {
+      "detail": "one-session alternate score is independent of alpha",
+      "name": "alpha_sensitivity:public_only: mu_alt stable",
+      "passed": true,
+      "values": {
+        "mu_values": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "detail": "privacy budget is non-increasing as alpha becomes stricter",
+      "name": "alpha_sensitivity:public_only: tau monotone",
+      "passed": true,
+      "values": {
+        "tau_values": [
+          1000000000,
+          1000000000,
+          1000000000,
+          1000000000,
+          1000000000,
+          1000000000,
+          1000000000,
+          1000000000
+        ]
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:public_only:0.35: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.35,
+        "expected": 1,
+        "mu_alt": 1.0
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:public_only:0.40: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.4,
+        "expected": 1,
+        "mu_alt": 1.0
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:public_only:0.45: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.45,
+        "expected": 1,
+        "mu_alt": 1.0
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:public_only:0.50: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 1.0
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:public_only:0.55: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.55,
+        "expected": 1,
+        "mu_alt": 1.0
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:public_only:0.60: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.6,
+        "expected": 1,
+        "mu_alt": 1.0
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:public_only:0.65: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.65,
+        "expected": 1,
+        "mu_alt": 1.0
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:public_only:0.70: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.7,
+        "expected": 1,
+        "mu_alt": 1.0
+      }
+    },
+    {
+      "detail": "one-session alternate score is independent of alpha",
+      "name": "alpha_sensitivity:concealed_only: mu_alt stable",
+      "passed": true,
+      "values": {
+        "mu_values": [
+          0.784,
+          0.784,
+          0.784,
+          0.784,
+          0.784,
+          0.784,
+          0.784,
+          0.784
+        ]
+      }
+    },
+    {
+      "detail": "privacy budget is non-increasing as alpha becomes stricter",
+      "name": "alpha_sensitivity:concealed_only: tau monotone",
+      "passed": true,
+      "values": {
+        "tau_values": [
+          5,
+          4,
+          4,
+          3,
+          3,
+          3,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:concealed_only:0.35: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.35,
+        "expected": 1,
+        "mu_alt": 0.784
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:concealed_only:0.40: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.4,
+        "expected": 1,
+        "mu_alt": 0.784
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:concealed_only:0.45: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.45,
+        "expected": 1,
+        "mu_alt": 0.784
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:concealed_only:0.50: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.784
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:concealed_only:0.55: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.55,
+        "expected": 1,
+        "mu_alt": 0.784
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:concealed_only:0.60: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.6,
+        "expected": 1,
+        "mu_alt": 0.784
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:concealed_only:0.65: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.65,
+        "expected": 1,
+        "mu_alt": 0.784
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:concealed_only:0.70: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.7,
+        "expected": 1,
+        "mu_alt": 0.784
+      }
+    },
+    {
+      "detail": "one-session alternate score is independent of alpha",
+      "name": "alpha_sensitivity:response_only: mu_alt stable",
+      "passed": true,
+      "values": {
+        "mu_values": [
+          0.448819,
+          0.448819,
+          0.448819,
+          0.448819,
+          0.448819,
+          0.448819,
+          0.448819,
+          0.448819
+        ]
+      }
+    },
+    {
+      "detail": "privacy budget is non-increasing as alpha becomes stricter",
+      "name": "alpha_sensitivity:response_only: tau monotone",
+      "passed": true,
+      "values": {
+        "tau_values": [
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:response_only:0.35: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.35,
+        "expected": 1,
+        "mu_alt": 0.448819
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:response_only:0.40: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.4,
+        "expected": 1,
+        "mu_alt": 0.448819
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:response_only:0.45: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.45,
+        "expected": 0,
+        "mu_alt": 0.448819
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:response_only:0.50: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.448819
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:response_only:0.55: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.55,
+        "expected": 0,
+        "mu_alt": 0.448819
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:response_only:0.60: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.6,
+        "expected": 0,
+        "mu_alt": 0.448819
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:response_only:0.65: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.65,
+        "expected": 0,
+        "mu_alt": 0.448819
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:response_only:0.70: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.7,
+        "expected": 0,
+        "mu_alt": 0.448819
+      }
+    },
+    {
+      "detail": "one-session alternate score is independent of alpha",
+      "name": "alpha_sensitivity:both: mu_alt stable",
+      "passed": true,
+      "values": {
+        "mu_values": [
+          0.351874,
+          0.351874,
+          0.351874,
+          0.351874,
+          0.351874,
+          0.351874,
+          0.351874,
+          0.351874
+        ]
+      }
+    },
+    {
+      "detail": "privacy budget is non-increasing as alpha becomes stricter",
+      "name": "alpha_sensitivity:both: tau monotone",
+      "passed": true,
+      "values": {
+        "tau_values": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:both:0.35: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.35,
+        "expected": 1,
+        "mu_alt": 0.351874
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:both:0.40: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.4,
+        "expected": 0,
+        "mu_alt": 0.351874
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:both:0.45: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.45,
+        "expected": 0,
+        "mu_alt": 0.351874
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:both:0.50: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.351874
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:both:0.55: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.55,
+        "expected": 0,
+        "mu_alt": 0.351874
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:both:0.60: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.6,
+        "expected": 0,
+        "mu_alt": 0.351874
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:both:0.65: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.65,
+        "expected": 0,
+        "mu_alt": 0.351874
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "alpha_sensitivity:both:0.70: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.7,
+        "expected": 0,
+        "mu_alt": 0.351874
+      }
+    },
+    {
+      "detail": "public-only mode remains unlinkable for the whole alpha sweep",
+      "name": "alpha_sensitivity: public_only always safe",
+      "passed": true,
+      "values": {}
+    },
+    {
+      "detail": "weaker response leakage raises the alternate-candidate score monotonically",
+      "name": "response_boundary:response_only: mu_alt monotone",
+      "passed": true,
+      "values": {
+        "mu_values": [
+          0.267717,
+          0.30315,
+          0.358268,
+          0.389764,
+          0.42126,
+          0.448819,
+          0.476378,
+          0.5,
+          0.523622,
+          0.547244,
+          0.566929,
+          0.586614,
+          0.606299,
+          0.622047,
+          0.637795,
+          0.653543,
+          0.669291,
+          0.681102,
+          0.692913,
+          0.720472,
+          0.732283
+        ]
+      }
+    },
+    {
+      "detail": "weaker response leakage never decreases the privacy budget",
+      "name": "response_boundary:response_only: tau monotone",
+      "passed": true,
+      "values": {
+        "tau_values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:20: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.267717
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:21: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.30315
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:22: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.358268
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:23: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.389764
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:24: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.42126
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:25: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.448819
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:26: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.476378
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:27: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.5
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:28: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.523622
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:29: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.547244
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:30: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.566929
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:31: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.586614
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:32: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.606299
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:33: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.622047
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:34: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.637795
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:35: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.653543
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:36: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.669291
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:37: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.681102
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:38: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.692913
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:39: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.720472
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:response_only:40: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.732283
+      }
+    },
+    {
+      "detail": "weaker response leakage raises the alternate-candidate score monotonically",
+      "name": "response_boundary:both: mu_alt monotone",
+      "passed": true,
+      "values": {
+        "mu_values": [
+          0.20989,
+          0.237669,
+          0.280882,
+          0.305575,
+          0.330268,
+          0.351874,
+          0.37348,
+          0.392,
+          0.41052,
+          0.429039,
+          0.444472,
+          0.459906,
+          0.475339,
+          0.487685,
+          0.500031,
+          0.512378,
+          0.524724,
+          0.533984,
+          0.543244,
+          0.56485,
+          0.57411
+        ]
+      }
+    },
+    {
+      "detail": "weaker response leakage never decreases the privacy budget",
+      "name": "response_boundary:both: tau monotone",
+      "passed": true,
+      "values": {
+        "tau_values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:20: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.20989
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:21: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.237669
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:22: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.280882
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:23: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.305575
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:24: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.330268
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:25: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.351874
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:26: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.37348
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:27: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.392
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:28: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.41052
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:29: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.429039
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:30: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.444472
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:31: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.459906
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:32: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.475339
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:33: verdict",
+      "passed": true,
+      "values": {
+        "actual": 0,
+        "alpha": 0.5,
+        "expected": 0,
+        "mu_alt": 0.487685
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:34: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.500031
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:35: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.512378
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:36: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.524724
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:37: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.533984
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:38: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.543244
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:39: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.56485
+      }
+    },
+    {
+      "detail": "one-session unlinkability agrees with the alpha-cut on the alternate score",
+      "name": "response_boundary:both:40: verdict",
+      "passed": true,
+      "values": {
+        "actual": 1,
+        "alpha": 0.5,
+        "expected": 1,
+        "mu_alt": 0.57411
+      }
+    }
+  ],
+  "files": {
+    "ablation_budget": "FDY-privacy/results/tables/reduced_5gaka_ablation_budget_lvl255_d2.csv",
+    "ablation_summary": "FDY-privacy/results/tables/reduced_5gaka_ablation_summary_lvl255_d2.csv",
+    "alpha_sensitivity": "FDY-privacy/results/tables/reduced_5gaka_alpha_sensitivity_lvl255_d2.csv",
+    "pair_murphi_summary": "FDY-privacy/results/tables/reduced_5gaka_pair_murphi_summary.csv",
+    "response_boundary": "FDY-privacy/results/tables/reduced_5gaka_response_boundary_lvl255_d2.csv",
+    "summary": "FDY-privacy/results/tables/reduced_5gaka_summary_lvl255_d2.csv",
+    "trace": "FDY-privacy/results/tables/reduced_5gaka_trace_lvl255_d2.csv"
+  },
+  "pair_murphi_configuration": {
+    "levels": 101,
+    "scope": "fixed qualitative endpoint cross-check",
+    "sigma_decimals": 2
+  },
+  "status": "pass",
+  "summary": {
+    "failed": 0,
+    "passed": 352,
+    "total": 352
+  },
+  "timestamp_utc": "2026-08-03T09:06:21.793576+00:00"
+}

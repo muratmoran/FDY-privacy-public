@@ -1,0 +1,9 @@
+world,mode,hidden_subscriber,target_concealed_noise,target_response_noise,mu_ue_a,mu_ue_b,a_eff,h_priv,a_norm,unlinkable
+same_user,public_only,UE_A,0.000000,0.000000,1.000000,1.000000,2,1.000000,1.000000,1
+same_user,concealed_only,UE_A,90.000000,0.000000,1.000000,0.784000,2,1.000000,1.000000,1
+same_user,response_only,UE_A,0.000000,25.000000,1.000000,0.448819,1,0.000000,0.000000,0
+same_user,both,UE_A,90.000000,25.000000,1.000000,0.351874,1,0.000000,0.000000,0
+different_user,public_only,UE_B,0.000000,0.000000,1.000000,1.000000,2,1.000000,1.000000,1
+different_user,concealed_only,UE_B,90.000000,0.000000,0.784000,1.000000,2,1.000000,1.000000,1
+different_user,response_only,UE_B,0.000000,25.000000,0.448819,1.000000,1,0.000000,0.000000,0
+different_user,both,UE_B,90.000000,25.000000,0.351874,1.000000,1,0.000000,0.000000,0

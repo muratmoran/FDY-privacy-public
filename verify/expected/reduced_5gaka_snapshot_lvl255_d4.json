@@ -1,0 +1,174 @@
+{
+  "_meta": {
+    "levels": 255,
+    "paired_murphi": "fixed lvl101_d2 qualitative cross-check",
+    "score_semantics": "quantize component memberships, multiply, then max-normalize",
+    "sigma_decimals": 4
+  },
+  "ablation_budget": {
+    "different_user|both": {
+      "final_session": 1,
+      "tau_priv": 1,
+      "unlinkable_final": 0
+    },
+    "different_user|concealed_only": {
+      "final_session": 3,
+      "tau_priv": 3,
+      "unlinkable_final": 0
+    },
+    "different_user|public_only": {
+      "final_session": 6,
+      "tau_priv": -1,
+      "unlinkable_final": 1
+    },
+    "different_user|response_only": {
+      "final_session": 1,
+      "tau_priv": 1,
+      "unlinkable_final": 0
+    },
+    "same_user|both": {
+      "final_session": 1,
+      "tau_priv": 1,
+      "unlinkable_final": 0
+    },
+    "same_user|concealed_only": {
+      "final_session": 3,
+      "tau_priv": 3,
+      "unlinkable_final": 0
+    },
+    "same_user|public_only": {
+      "final_session": 6,
+      "tau_priv": -1,
+      "unlinkable_final": 1
+    },
+    "same_user|response_only": {
+      "final_session": 1,
+      "tau_priv": 1,
+      "unlinkable_final": 0
+    }
+  },
+  "ablation_summary": {
+    "different_user|both": {
+      "a_eff": 1,
+      "mu_ue_a": 0.351874,
+      "mu_ue_b": 1.0,
+      "unlinkable": 0
+    },
+    "different_user|concealed_only": {
+      "a_eff": 2,
+      "mu_ue_a": 0.784,
+      "mu_ue_b": 1.0,
+      "unlinkable": 1
+    },
+    "different_user|public_only": {
+      "a_eff": 2,
+      "mu_ue_a": 1.0,
+      "mu_ue_b": 1.0,
+      "unlinkable": 1
+    },
+    "different_user|response_only": {
+      "a_eff": 1,
+      "mu_ue_a": 0.448819,
+      "mu_ue_b": 1.0,
+      "unlinkable": 0
+    },
+    "same_user|both": {
+      "a_eff": 1,
+      "mu_ue_a": 1.0,
+      "mu_ue_b": 0.351874,
+      "unlinkable": 0
+    },
+    "same_user|concealed_only": {
+      "a_eff": 2,
+      "mu_ue_a": 1.0,
+      "mu_ue_b": 0.784,
+      "unlinkable": 1
+    },
+    "same_user|public_only": {
+      "a_eff": 2,
+      "mu_ue_a": 1.0,
+      "mu_ue_b": 1.0,
+      "unlinkable": 1
+    },
+    "same_user|response_only": {
+      "a_eff": 1,
+      "mu_ue_a": 1.0,
+      "mu_ue_b": 0.448819,
+      "unlinkable": 0
+    }
+  },
+  "murphi": {
+    "paired_concealed_only": {
+      "invariant": "",
+      "rules": 8,
+      "states": 9,
+      "status": "pass"
+    },
+    "paired_leaky": {
+      "invariant": "same-user world preserves unlinkability",
+      "rules": 7,
+      "states": 8,
+      "status": "fail"
+    },
+    "paired_response_only": {
+      "invariant": "same-user world preserves unlinkability",
+      "rules": 7,
+      "states": 8,
+      "status": "fail"
+    },
+    "paired_safe": {
+      "invariant": "",
+      "rules": 8,
+      "states": 9,
+      "status": "pass"
+    }
+  },
+  "summary": {
+    "different_user|leaky": {
+      "a_eff": 1,
+      "mu_ue_a": 0.351874,
+      "mu_ue_b": 1.0,
+      "unlinkable": 0
+    },
+    "different_user|public_only": {
+      "a_eff": 2,
+      "mu_ue_a": 1.0,
+      "mu_ue_b": 1.0,
+      "unlinkable": 1
+    },
+    "same_user|leaky": {
+      "a_eff": 1,
+      "mu_ue_a": 1.0,
+      "mu_ue_b": 0.351874,
+      "unlinkable": 0
+    },
+    "same_user|public_only": {
+      "a_eff": 2,
+      "mu_ue_a": 1.0,
+      "mu_ue_b": 1.0,
+      "unlinkable": 1
+    }
+  },
+  "trace": {
+    "different_user|s2_leak_concealed_id": {
+      "mu_ue_a": 0.784,
+      "mu_ue_b": 1.0,
+      "unlinkable": 1
+    },
+    "different_user|s2_leak_response": {
+      "mu_ue_a": 0.351874,
+      "mu_ue_b": 1.0,
+      "unlinkable": 0
+    },
+    "same_user|s2_leak_concealed_id": {
+      "mu_ue_a": 1.0,
+      "mu_ue_b": 0.784,
+      "unlinkable": 1
+    },
+    "same_user|s2_leak_response": {
+      "mu_ue_a": 1.0,
+      "mu_ue_b": 0.351874,
+      "unlinkable": 0
+    }
+  }
+}

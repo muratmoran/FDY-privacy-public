@@ -1,0 +1,4620 @@
+{
+  "artifacts": [
+    {
+      "errors": [],
+      "files": {
+        "ablation_budget": "FDY-privacy/results/tables/reduced_5gaka_ablation_budget_lvl101_d2.csv",
+        "ablation_summary": "FDY-privacy/results/tables/reduced_5gaka_ablation_summary_lvl101_d2.csv",
+        "alpha_sensitivity": "FDY-privacy/results/tables/reduced_5gaka_alpha_sensitivity_lvl101_d2.csv",
+        "budget": "FDY-privacy/results/tables/reduced_5gaka_budget_lvl101_d2.csv",
+        "oracle_report": "FDY-privacy/verify/results/reduced_5gaka_oracle_report_lvl101_d2.json",
+        "response_boundary": "FDY-privacy/results/tables/reduced_5gaka_response_boundary_lvl101_d2.csv",
+        "snapshot": "FDY-privacy/verify/expected/reduced_5gaka_snapshot_lvl101_d2.json",
+        "summary": "FDY-privacy/results/tables/reduced_5gaka_summary_lvl101_d2.csv",
+        "trace": "FDY-privacy/results/tables/reduced_5gaka_trace_lvl101_d2.csv",
+        "verification_report": "FDY-privacy/verify/results/reduced_5gaka_verification_report_lvl101_d2.json"
+      },
+      "levels": 101,
+      "row_counts": {
+        "ablation_budget": 8,
+        "ablation_summary": 8,
+        "alpha_sensitivity": 32,
+        "budget": 18,
+        "response_boundary": 42,
+        "summary": 4,
+        "trace": 20
+      },
+      "sigma_decimals": 2,
+      "status": "pass",
+      "suffix": "lvl101_d2"
+    },
+    {
+      "errors": [],
+      "files": {
+        "ablation_budget": "FDY-privacy/results/tables/reduced_5gaka_ablation_budget_lvl255_d2.csv",
+        "ablation_summary": "FDY-privacy/results/tables/reduced_5gaka_ablation_summary_lvl255_d2.csv",
+        "alpha_sensitivity": "FDY-privacy/results/tables/reduced_5gaka_alpha_sensitivity_lvl255_d2.csv",
+        "budget": "FDY-privacy/results/tables/reduced_5gaka_budget_lvl255_d2.csv",
+        "oracle_report": "FDY-privacy/verify/results/reduced_5gaka_oracle_report_lvl255_d2.json",
+        "response_boundary": "FDY-privacy/results/tables/reduced_5gaka_response_boundary_lvl255_d2.csv",
+        "snapshot": "FDY-privacy/verify/expected/reduced_5gaka_snapshot_lvl255_d2.json",
+        "summary": "FDY-privacy/results/tables/reduced_5gaka_summary_lvl255_d2.csv",
+        "trace": "FDY-privacy/results/tables/reduced_5gaka_trace_lvl255_d2.csv",
+        "verification_report": "FDY-privacy/verify/results/reduced_5gaka_verification_report_lvl255_d2.json"
+      },
+      "levels": 255,
+      "row_counts": {
+        "ablation_budget": 8,
+        "ablation_summary": 8,
+        "alpha_sensitivity": 32,
+        "budget": 18,
+        "response_boundary": 42,
+        "summary": 4,
+        "trace": 20
+      },
+      "sigma_decimals": 2,
+      "status": "pass",
+      "suffix": "lvl255_d2"
+    },
+    {
+      "errors": [],
+      "files": {
+        "ablation_budget": "FDY-privacy/results/tables/reduced_5gaka_ablation_budget_lvl101_d4.csv",
+        "ablation_summary": "FDY-privacy/results/tables/reduced_5gaka_ablation_summary_lvl101_d4.csv",
+        "alpha_sensitivity": "FDY-privacy/results/tables/reduced_5gaka_alpha_sensitivity_lvl101_d4.csv",
+        "budget": "FDY-privacy/results/tables/reduced_5gaka_budget_lvl101_d4.csv",
+        "oracle_report": "FDY-privacy/verify/results/reduced_5gaka_oracle_report_lvl101_d4.json",
+        "response_boundary": "FDY-privacy/results/tables/reduced_5gaka_response_boundary_lvl101_d4.csv",
+        "snapshot": "FDY-privacy/verify/expected/reduced_5gaka_snapshot_lvl101_d4.json",
+        "summary": "FDY-privacy/results/tables/reduced_5gaka_summary_lvl101_d4.csv",
+        "trace": "FDY-privacy/results/tables/reduced_5gaka_trace_lvl101_d4.csv",
+        "verification_report": "FDY-privacy/verify/results/reduced_5gaka_verification_report_lvl101_d4.json"
+      },
+      "levels": 101,
+      "row_counts": {
+        "ablation_budget": 8,
+        "ablation_summary": 8,
+        "alpha_sensitivity": 32,
+        "budget": 18,
+        "response_boundary": 42,
+        "summary": 4,
+        "trace": 20
+      },
+      "sigma_decimals": 4,
+      "status": "pass",
+      "suffix": "lvl101_d4"
+    },
+    {
+      "errors": [],
+      "files": {
+        "ablation_budget": "FDY-privacy/results/tables/reduced_5gaka_ablation_budget_lvl255_d4.csv",
+        "ablation_summary": "FDY-privacy/results/tables/reduced_5gaka_ablation_summary_lvl255_d4.csv",
+        "alpha_sensitivity": "FDY-privacy/results/tables/reduced_5gaka_alpha_sensitivity_lvl255_d4.csv",
+        "budget": "FDY-privacy/results/tables/reduced_5gaka_budget_lvl255_d4.csv",
+        "oracle_report": "FDY-privacy/verify/results/reduced_5gaka_oracle_report_lvl255_d4.json",
+        "response_boundary": "FDY-privacy/results/tables/reduced_5gaka_response_boundary_lvl255_d4.csv",
+        "snapshot": "FDY-privacy/verify/expected/reduced_5gaka_snapshot_lvl255_d4.json",
+        "summary": "FDY-privacy/results/tables/reduced_5gaka_summary_lvl255_d4.csv",
+        "trace": "FDY-privacy/results/tables/reduced_5gaka_trace_lvl255_d4.csv",
+        "verification_report": "FDY-privacy/verify/results/reduced_5gaka_verification_report_lvl255_d4.json"
+      },
+      "levels": 255,
+      "row_counts": {
+        "ablation_budget": 8,
+        "ablation_summary": 8,
+        "alpha_sensitivity": 32,
+        "budget": 18,
+        "response_boundary": 42,
+        "summary": 4,
+        "trace": 20
+      },
+      "sigma_decimals": 4,
+      "status": "pass",
+      "suffix": "lvl255_d4"
+    }
+  ],
+  "comparisons": [
+    {
+      "ablation_verdicts_match": true,
+      "budgets_match": true,
+      "candidate": "lvl255_d2",
+      "core_invariants_pass": true,
+      "factor": "membership_levels",
+      "fixed": {
+        "sigma_decimals": 2
+      },
+      "grid_efficacy": {
+        "detail": "fixed-sigma membership-level edges must change at least one core privacy score",
+        "max_core_score_delta": 0.008343999999999963,
+        "pass": true,
+        "required": true
+      },
+      "pass": true,
+      "reference": "lvl101_d2",
+      "sensitivity_drift_detected": true,
+      "sensitivity_structure_pass": true,
+      "summary_verdicts_match": true,
+      "tables": {
+        "ablation_budget": {
+          "candidate_rows": 8,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "target_concealed_noise",
+            "target_response_noise",
+            "max_sessions",
+            "tau_priv",
+            "final_session",
+            "a_eff_final",
+            "h_priv_final",
+            "a_norm_final",
+            "unlinkable_final"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 88,
+            "max_abs_delta": 0.008343999999999963,
+            "max_at": {
+              "candidate": 0.466403,
+              "field": "mu_ue_a",
+              "reference": 0.474747,
+              "row_key": [
+                "different_user",
+                "concealed_only"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 8,
+          "score_delta": {
+            "fields_compared": 16,
+            "max_abs_delta": 0.008343999999999963,
+            "max_at": {
+              "candidate": 0.466403,
+              "field": "mu_ue_a",
+              "reference": 0.474747,
+              "row_key": [
+                "different_user",
+                "concealed_only"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "ablation_summary": {
+          "candidate_rows": 8,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "target_concealed_noise",
+            "target_response_noise",
+            "a_eff",
+            "h_priv",
+            "a_norm",
+            "unlinkable"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 64,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.784,
+              "field": "mu_ue_a",
+              "reference": 0.777778,
+              "row_key": [
+                "different_user",
+                "concealed_only"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 8,
+          "score_delta": {
+            "fields_compared": 16,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.784,
+              "field": "mu_ue_a",
+              "reference": 0.777778,
+              "row_key": [
+                "different_user",
+                "concealed_only"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "alpha_sensitivity": {
+          "candidate_rows": 32,
+          "columns_match": true,
+          "exact_drift_accepted": true,
+          "exact_field_comparison": {
+            "match": false,
+            "mismatch_count": 3,
+            "mismatches": [
+              {
+                "candidate": "1",
+                "field": "a_eff",
+                "reference": "2",
+                "row_key": [
+                  "response_only",
+                  "0.45"
+                ]
+              },
+              {
+                "candidate": "0",
+                "field": "unlinkable",
+                "reference": "1",
+                "row_key": [
+                  "response_only",
+                  "0.45"
+                ]
+              },
+              {
+                "candidate": "1",
+                "field": "tau_priv",
+                "reference": "2",
+                "row_key": [
+                  "response_only",
+                  "0.45"
+                ]
+              }
+            ],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "a_eff",
+            "unlinkable",
+            "tau_priv"
+          ],
+          "exact_fields_match": false,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 160,
+            "max_abs_delta": 1.0,
+            "max_at": {
+              "candidate": 1.0,
+              "field": "a_eff",
+              "reference": 2.0,
+              "row_key": [
+                "response_only",
+                "0.45"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 32,
+          "score_delta": {
+            "fields_compared": 32,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.784,
+              "field": "mu_alt",
+              "reference": 0.777778,
+              "row_key": [
+                "concealed_only",
+                "0.35"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "budget": {
+          "candidate_rows": 18,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "max_sessions",
+            "tau_priv",
+            "final_session",
+            "a_eff_final",
+            "h_priv_final",
+            "a_norm_final",
+            "unlinkable_final"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 198,
+            "max_abs_delta": 0.004534999999999956,
+            "max_at": {
+              "candidate": 0.371829,
+              "field": "mu_ue_a",
+              "reference": 0.376364,
+              "row_key": [
+                "different_user",
+                "100.000000",
+                "65.000000"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 18,
+          "score_delta": {
+            "fields_compared": 36,
+            "max_abs_delta": 0.004534999999999956,
+            "max_at": {
+              "candidate": 0.371829,
+              "field": "mu_ue_a",
+              "reference": 0.376364,
+              "row_key": [
+                "different_user",
+                "100.000000",
+                "65.000000"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "response_boundary": {
+          "candidate_rows": 42,
+          "columns_match": true,
+          "exact_drift_accepted": true,
+          "exact_field_comparison": {
+            "match": false,
+            "mismatch_count": 4,
+            "mismatches": [
+              {
+                "candidate": "2",
+                "field": "a_eff",
+                "reference": "1",
+                "row_key": [
+                  "both",
+                  "34"
+                ]
+              },
+              {
+                "candidate": "1",
+                "field": "unlinkable",
+                "reference": "0",
+                "row_key": [
+                  "both",
+                  "34"
+                ]
+              },
+              {
+                "candidate": "2",
+                "field": "tau_priv",
+                "reference": "1",
+                "row_key": [
+                  "both",
+                  "34"
+                ]
+              },
+              {
+                "candidate": "2",
+                "field": "tau_priv",
+                "reference": "3",
+                "row_key": [
+                  "response_only",
+                  "38"
+                ]
+              }
+            ],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "alpha",
+            "a_eff",
+            "unlinkable",
+            "tau_priv"
+          ],
+          "exact_fields_match": false,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 252,
+            "max_abs_delta": 1.0,
+            "max_at": {
+              "candidate": 2.0,
+              "field": "a_eff",
+              "reference": 1.0,
+              "row_key": [
+                "both",
+                "34"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 42,
+          "score_delta": {
+            "fields_compared": 42,
+            "max_abs_delta": 0.008672000000000013,
+            "max_at": {
+              "candidate": 0.475339,
+              "field": "mu_alt",
+              "reference": 0.466667,
+              "row_key": [
+                "both",
+                "32"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "summary": {
+          "candidate_rows": 4,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "target_concealed_noise",
+            "target_response_noise",
+            "a_eff",
+            "h_priv",
+            "a_norm",
+            "unlinkable"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 32,
+            "max_abs_delta": 0.0018740000000000423,
+            "max_at": {
+              "candidate": 0.351874,
+              "field": "mu_ue_a",
+              "reference": 0.35,
+              "row_key": [
+                "different_user",
+                "leaky"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 4,
+          "score_delta": {
+            "fields_compared": 8,
+            "max_abs_delta": 0.0018740000000000423,
+            "max_at": {
+              "candidate": 0.351874,
+              "field": "mu_ue_a",
+              "reference": 0.35,
+              "row_key": [
+                "different_user",
+                "leaky"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "trace": {
+          "candidate_rows": 20,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "session",
+            "step_name",
+            "step_class",
+            "visible_class",
+            "a_eff",
+            "h_priv",
+            "a_norm",
+            "unlinkable"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 320,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.784,
+              "field": "mu_ue_a",
+              "reference": 0.777778,
+              "row_key": [
+                "different_user",
+                "7"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 20,
+          "score_delta": {
+            "fields_compared": 40,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.784,
+              "field": "mu_ue_a",
+              "reference": 0.777778,
+              "row_key": [
+                "different_user",
+                "7"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        }
+      },
+      "transitions": {
+        "all_match": false,
+        "alpha_sensitivity_transitions": {
+          "candidate": {
+            "both": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.40",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ],
+            "concealed_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "5",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.40",
+                "tau_priv": "4",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.50",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.65",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "public_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "-1",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.45",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ]
+          },
+          "match": false,
+          "reference": {
+            "both": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.40",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ],
+            "concealed_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "5",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.40",
+                "tau_priv": "4",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.50",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.65",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "public_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "-1",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.50",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ]
+          }
+        },
+        "required_pass": true,
+        "response_boundary_transitions": {
+          "candidate": {
+            "both": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "34",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "27",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "39",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              }
+            ]
+          },
+          "match": false,
+          "reference": {
+            "both": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "27",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "38",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              }
+            ]
+          }
+        },
+        "trace_first_failures": {
+          "candidate": {
+            "different_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            },
+            "same_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            }
+          },
+          "match": true,
+          "reference": {
+            "different_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            },
+            "same_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            }
+          }
+        },
+        "trace_metric_transitions": {
+          "candidate": {
+            "different_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ],
+            "same_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ]
+          },
+          "match": true,
+          "reference": {
+            "different_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ],
+            "same_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "ablation_verdicts_match": true,
+      "budgets_match": true,
+      "candidate": "lvl101_d4",
+      "core_invariants_pass": true,
+      "factor": "sigma_decimals",
+      "fixed": {
+        "membership_levels": 101
+      },
+      "grid_efficacy": {
+        "detail": "not required for this edge",
+        "max_core_score_delta": 0.0,
+        "pass": true,
+        "required": false
+      },
+      "pass": true,
+      "reference": "lvl101_d2",
+      "sensitivity_drift_detected": false,
+      "sensitivity_structure_pass": true,
+      "summary_verdicts_match": true,
+      "tables": {
+        "ablation_budget": {
+          "candidate_rows": 8,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "target_concealed_noise",
+            "target_response_noise",
+            "max_sessions",
+            "tau_priv",
+            "final_session",
+            "a_eff_final",
+            "h_priv_final",
+            "a_norm_final",
+            "unlinkable_final"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 88,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 1.0,
+              "field": "a_eff_final",
+              "reference": 1.0,
+              "row_key": [
+                "different_user",
+                "both"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 8,
+          "score_delta": {
+            "fields_compared": 16,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 0.35,
+              "field": "mu_ue_a",
+              "reference": 0.35,
+              "row_key": [
+                "different_user",
+                "both"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "ablation_summary": {
+          "candidate_rows": 8,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "target_concealed_noise",
+            "target_response_noise",
+            "a_eff",
+            "h_priv",
+            "a_norm",
+            "unlinkable"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 64,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 1.0,
+              "field": "a_eff",
+              "reference": 1.0,
+              "row_key": [
+                "different_user",
+                "both"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 8,
+          "score_delta": {
+            "fields_compared": 16,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 0.35,
+              "field": "mu_ue_a",
+              "reference": 0.35,
+              "row_key": [
+                "different_user",
+                "both"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "alpha_sensitivity": {
+          "candidate_rows": 32,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "a_eff",
+            "unlinkable",
+            "tau_priv"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 160,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 2.0,
+              "field": "a_eff",
+              "reference": 2.0,
+              "row_key": [
+                "both",
+                "0.35"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 32,
+          "score_delta": {
+            "fields_compared": 32,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 0.35,
+              "field": "mu_alt",
+              "reference": 0.35,
+              "row_key": [
+                "both",
+                "0.35"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "budget": {
+          "candidate_rows": 18,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "max_sessions",
+            "tau_priv",
+            "final_session",
+            "a_eff_final",
+            "h_priv_final",
+            "a_norm_final",
+            "unlinkable_final"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 198,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 1.0,
+              "field": "a_eff_final",
+              "reference": 1.0,
+              "row_key": [
+                "different_user",
+                "100.000000",
+                "65.000000"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 18,
+          "score_delta": {
+            "fields_compared": 36,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 0.376364,
+              "field": "mu_ue_a",
+              "reference": 0.376364,
+              "row_key": [
+                "different_user",
+                "100.000000",
+                "65.000000"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "response_boundary": {
+          "candidate_rows": 42,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "alpha",
+            "a_eff",
+            "unlinkable",
+            "tau_priv"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 252,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 1.0,
+              "field": "a_eff",
+              "reference": 1.0,
+              "row_key": [
+                "both",
+                "20"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 42,
+          "score_delta": {
+            "fields_compared": 42,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 0.21,
+              "field": "mu_alt",
+              "reference": 0.21,
+              "row_key": [
+                "both",
+                "20"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "summary": {
+          "candidate_rows": 4,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "target_concealed_noise",
+            "target_response_noise",
+            "a_eff",
+            "h_priv",
+            "a_norm",
+            "unlinkable"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 32,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 1.0,
+              "field": "a_eff",
+              "reference": 1.0,
+              "row_key": [
+                "different_user",
+                "leaky"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 4,
+          "score_delta": {
+            "fields_compared": 8,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 0.35,
+              "field": "mu_ue_a",
+              "reference": 0.35,
+              "row_key": [
+                "different_user",
+                "leaky"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "trace": {
+          "candidate_rows": 20,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "session",
+            "step_name",
+            "step_class",
+            "visible_class",
+            "a_eff",
+            "h_priv",
+            "a_norm",
+            "unlinkable"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 320,
+            "max_abs_delta": 0.0045000000000001705,
+            "max_at": {
+              "candidate": 24.4745,
+              "field": "target_response_sigma",
+              "reference": 24.47,
+              "row_key": [
+                "different_user",
+                "10"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 20,
+          "score_delta": {
+            "fields_compared": 40,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 1.0,
+              "field": "mu_ue_a",
+              "reference": 1.0,
+              "row_key": [
+                "different_user",
+                "1"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        }
+      },
+      "transitions": {
+        "all_match": true,
+        "alpha_sensitivity_transitions": {
+          "candidate": {
+            "both": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.40",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ],
+            "concealed_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "5",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.40",
+                "tau_priv": "4",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.50",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.65",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "public_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "-1",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.50",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ]
+          },
+          "match": true,
+          "reference": {
+            "both": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.40",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ],
+            "concealed_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "5",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.40",
+                "tau_priv": "4",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.50",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.65",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "public_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "-1",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.50",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ]
+          }
+        },
+        "required_pass": true,
+        "response_boundary_transitions": {
+          "candidate": {
+            "both": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "27",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "38",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              }
+            ]
+          },
+          "match": true,
+          "reference": {
+            "both": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "27",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "38",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              }
+            ]
+          }
+        },
+        "trace_first_failures": {
+          "candidate": {
+            "different_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            },
+            "same_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            }
+          },
+          "match": true,
+          "reference": {
+            "different_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            },
+            "same_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            }
+          }
+        },
+        "trace_metric_transitions": {
+          "candidate": {
+            "different_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ],
+            "same_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ]
+          },
+          "match": true,
+          "reference": {
+            "different_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ],
+            "same_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "ablation_verdicts_match": true,
+      "budgets_match": true,
+      "candidate": "lvl255_d4",
+      "core_invariants_pass": true,
+      "factor": "combined",
+      "fixed": {},
+      "grid_efficacy": {
+        "detail": "not required for this edge",
+        "max_core_score_delta": 0.008343999999999963,
+        "pass": true,
+        "required": false
+      },
+      "pass": true,
+      "reference": "lvl101_d2",
+      "sensitivity_drift_detected": true,
+      "sensitivity_structure_pass": true,
+      "summary_verdicts_match": true,
+      "tables": {
+        "ablation_budget": {
+          "candidate_rows": 8,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "target_concealed_noise",
+            "target_response_noise",
+            "max_sessions",
+            "tau_priv",
+            "final_session",
+            "a_eff_final",
+            "h_priv_final",
+            "a_norm_final",
+            "unlinkable_final"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 88,
+            "max_abs_delta": 0.008343999999999963,
+            "max_at": {
+              "candidate": 0.466403,
+              "field": "mu_ue_a",
+              "reference": 0.474747,
+              "row_key": [
+                "different_user",
+                "concealed_only"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 8,
+          "score_delta": {
+            "fields_compared": 16,
+            "max_abs_delta": 0.008343999999999963,
+            "max_at": {
+              "candidate": 0.466403,
+              "field": "mu_ue_a",
+              "reference": 0.474747,
+              "row_key": [
+                "different_user",
+                "concealed_only"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "ablation_summary": {
+          "candidate_rows": 8,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "target_concealed_noise",
+            "target_response_noise",
+            "a_eff",
+            "h_priv",
+            "a_norm",
+            "unlinkable"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 64,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.784,
+              "field": "mu_ue_a",
+              "reference": 0.777778,
+              "row_key": [
+                "different_user",
+                "concealed_only"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 8,
+          "score_delta": {
+            "fields_compared": 16,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.784,
+              "field": "mu_ue_a",
+              "reference": 0.777778,
+              "row_key": [
+                "different_user",
+                "concealed_only"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "alpha_sensitivity": {
+          "candidate_rows": 32,
+          "columns_match": true,
+          "exact_drift_accepted": true,
+          "exact_field_comparison": {
+            "match": false,
+            "mismatch_count": 3,
+            "mismatches": [
+              {
+                "candidate": "1",
+                "field": "a_eff",
+                "reference": "2",
+                "row_key": [
+                  "response_only",
+                  "0.45"
+                ]
+              },
+              {
+                "candidate": "0",
+                "field": "unlinkable",
+                "reference": "1",
+                "row_key": [
+                  "response_only",
+                  "0.45"
+                ]
+              },
+              {
+                "candidate": "1",
+                "field": "tau_priv",
+                "reference": "2",
+                "row_key": [
+                  "response_only",
+                  "0.45"
+                ]
+              }
+            ],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "a_eff",
+            "unlinkable",
+            "tau_priv"
+          ],
+          "exact_fields_match": false,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 160,
+            "max_abs_delta": 1.0,
+            "max_at": {
+              "candidate": 1.0,
+              "field": "a_eff",
+              "reference": 2.0,
+              "row_key": [
+                "response_only",
+                "0.45"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 32,
+          "score_delta": {
+            "fields_compared": 32,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.784,
+              "field": "mu_alt",
+              "reference": 0.777778,
+              "row_key": [
+                "concealed_only",
+                "0.35"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "budget": {
+          "candidate_rows": 18,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "max_sessions",
+            "tau_priv",
+            "final_session",
+            "a_eff_final",
+            "h_priv_final",
+            "a_norm_final",
+            "unlinkable_final"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 198,
+            "max_abs_delta": 0.004534999999999956,
+            "max_at": {
+              "candidate": 0.371829,
+              "field": "mu_ue_a",
+              "reference": 0.376364,
+              "row_key": [
+                "different_user",
+                "100.000000",
+                "65.000000"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 18,
+          "score_delta": {
+            "fields_compared": 36,
+            "max_abs_delta": 0.004534999999999956,
+            "max_at": {
+              "candidate": 0.371829,
+              "field": "mu_ue_a",
+              "reference": 0.376364,
+              "row_key": [
+                "different_user",
+                "100.000000",
+                "65.000000"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "response_boundary": {
+          "candidate_rows": 42,
+          "columns_match": true,
+          "exact_drift_accepted": true,
+          "exact_field_comparison": {
+            "match": false,
+            "mismatch_count": 4,
+            "mismatches": [
+              {
+                "candidate": "2",
+                "field": "a_eff",
+                "reference": "1",
+                "row_key": [
+                  "both",
+                  "34"
+                ]
+              },
+              {
+                "candidate": "1",
+                "field": "unlinkable",
+                "reference": "0",
+                "row_key": [
+                  "both",
+                  "34"
+                ]
+              },
+              {
+                "candidate": "2",
+                "field": "tau_priv",
+                "reference": "1",
+                "row_key": [
+                  "both",
+                  "34"
+                ]
+              },
+              {
+                "candidate": "2",
+                "field": "tau_priv",
+                "reference": "3",
+                "row_key": [
+                  "response_only",
+                  "38"
+                ]
+              }
+            ],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "alpha",
+            "a_eff",
+            "unlinkable",
+            "tau_priv"
+          ],
+          "exact_fields_match": false,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 252,
+            "max_abs_delta": 1.0,
+            "max_at": {
+              "candidate": 2.0,
+              "field": "a_eff",
+              "reference": 1.0,
+              "row_key": [
+                "both",
+                "34"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 42,
+          "score_delta": {
+            "fields_compared": 42,
+            "max_abs_delta": 0.008672000000000013,
+            "max_at": {
+              "candidate": 0.475339,
+              "field": "mu_alt",
+              "reference": 0.466667,
+              "row_key": [
+                "both",
+                "32"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "summary": {
+          "candidate_rows": 4,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "target_concealed_noise",
+            "target_response_noise",
+            "a_eff",
+            "h_priv",
+            "a_norm",
+            "unlinkable"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 32,
+            "max_abs_delta": 0.0018740000000000423,
+            "max_at": {
+              "candidate": 0.351874,
+              "field": "mu_ue_a",
+              "reference": 0.35,
+              "row_key": [
+                "different_user",
+                "leaky"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 4,
+          "score_delta": {
+            "fields_compared": 8,
+            "max_abs_delta": 0.0018740000000000423,
+            "max_at": {
+              "candidate": 0.351874,
+              "field": "mu_ue_a",
+              "reference": 0.35,
+              "row_key": [
+                "different_user",
+                "leaky"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "trace": {
+          "candidate_rows": 20,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "session",
+            "step_name",
+            "step_class",
+            "visible_class",
+            "a_eff",
+            "h_priv",
+            "a_norm",
+            "unlinkable"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 320,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.784,
+              "field": "mu_ue_a",
+              "reference": 0.777778,
+              "row_key": [
+                "different_user",
+                "7"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 20,
+          "score_delta": {
+            "fields_compared": 40,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.784,
+              "field": "mu_ue_a",
+              "reference": 0.777778,
+              "row_key": [
+                "different_user",
+                "7"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        }
+      },
+      "transitions": {
+        "all_match": false,
+        "alpha_sensitivity_transitions": {
+          "candidate": {
+            "both": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.40",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ],
+            "concealed_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "5",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.40",
+                "tau_priv": "4",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.50",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.65",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "public_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "-1",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.45",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ]
+          },
+          "match": false,
+          "reference": {
+            "both": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.40",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ],
+            "concealed_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "5",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.40",
+                "tau_priv": "4",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.50",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.65",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "public_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "-1",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.50",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ]
+          }
+        },
+        "required_pass": true,
+        "response_boundary_transitions": {
+          "candidate": {
+            "both": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "34",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "27",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "39",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              }
+            ]
+          },
+          "match": false,
+          "reference": {
+            "both": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "27",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "38",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              }
+            ]
+          }
+        },
+        "trace_first_failures": {
+          "candidate": {
+            "different_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            },
+            "same_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            }
+          },
+          "match": true,
+          "reference": {
+            "different_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            },
+            "same_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            }
+          }
+        },
+        "trace_metric_transitions": {
+          "candidate": {
+            "different_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ],
+            "same_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ]
+          },
+          "match": true,
+          "reference": {
+            "different_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ],
+            "same_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "ablation_verdicts_match": true,
+      "budgets_match": true,
+      "candidate": "lvl101_d4",
+      "core_invariants_pass": true,
+      "factor": "combined",
+      "fixed": {},
+      "grid_efficacy": {
+        "detail": "not required for this edge",
+        "max_core_score_delta": 0.008343999999999963,
+        "pass": true,
+        "required": false
+      },
+      "pass": true,
+      "reference": "lvl255_d2",
+      "sensitivity_drift_detected": true,
+      "sensitivity_structure_pass": true,
+      "summary_verdicts_match": true,
+      "tables": {
+        "ablation_budget": {
+          "candidate_rows": 8,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "target_concealed_noise",
+            "target_response_noise",
+            "max_sessions",
+            "tau_priv",
+            "final_session",
+            "a_eff_final",
+            "h_priv_final",
+            "a_norm_final",
+            "unlinkable_final"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 88,
+            "max_abs_delta": 0.008343999999999963,
+            "max_at": {
+              "candidate": 0.474747,
+              "field": "mu_ue_a",
+              "reference": 0.466403,
+              "row_key": [
+                "different_user",
+                "concealed_only"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 8,
+          "score_delta": {
+            "fields_compared": 16,
+            "max_abs_delta": 0.008343999999999963,
+            "max_at": {
+              "candidate": 0.474747,
+              "field": "mu_ue_a",
+              "reference": 0.466403,
+              "row_key": [
+                "different_user",
+                "concealed_only"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "ablation_summary": {
+          "candidate_rows": 8,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "target_concealed_noise",
+            "target_response_noise",
+            "a_eff",
+            "h_priv",
+            "a_norm",
+            "unlinkable"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 64,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.777778,
+              "field": "mu_ue_a",
+              "reference": 0.784,
+              "row_key": [
+                "different_user",
+                "concealed_only"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 8,
+          "score_delta": {
+            "fields_compared": 16,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.777778,
+              "field": "mu_ue_a",
+              "reference": 0.784,
+              "row_key": [
+                "different_user",
+                "concealed_only"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "alpha_sensitivity": {
+          "candidate_rows": 32,
+          "columns_match": true,
+          "exact_drift_accepted": true,
+          "exact_field_comparison": {
+            "match": false,
+            "mismatch_count": 3,
+            "mismatches": [
+              {
+                "candidate": "2",
+                "field": "a_eff",
+                "reference": "1",
+                "row_key": [
+                  "response_only",
+                  "0.45"
+                ]
+              },
+              {
+                "candidate": "1",
+                "field": "unlinkable",
+                "reference": "0",
+                "row_key": [
+                  "response_only",
+                  "0.45"
+                ]
+              },
+              {
+                "candidate": "2",
+                "field": "tau_priv",
+                "reference": "1",
+                "row_key": [
+                  "response_only",
+                  "0.45"
+                ]
+              }
+            ],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "a_eff",
+            "unlinkable",
+            "tau_priv"
+          ],
+          "exact_fields_match": false,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 160,
+            "max_abs_delta": 1.0,
+            "max_at": {
+              "candidate": 2.0,
+              "field": "a_eff",
+              "reference": 1.0,
+              "row_key": [
+                "response_only",
+                "0.45"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 32,
+          "score_delta": {
+            "fields_compared": 32,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.777778,
+              "field": "mu_alt",
+              "reference": 0.784,
+              "row_key": [
+                "concealed_only",
+                "0.35"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "budget": {
+          "candidate_rows": 18,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "max_sessions",
+            "tau_priv",
+            "final_session",
+            "a_eff_final",
+            "h_priv_final",
+            "a_norm_final",
+            "unlinkable_final"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 198,
+            "max_abs_delta": 0.004534999999999956,
+            "max_at": {
+              "candidate": 0.376364,
+              "field": "mu_ue_a",
+              "reference": 0.371829,
+              "row_key": [
+                "different_user",
+                "100.000000",
+                "65.000000"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 18,
+          "score_delta": {
+            "fields_compared": 36,
+            "max_abs_delta": 0.004534999999999956,
+            "max_at": {
+              "candidate": 0.376364,
+              "field": "mu_ue_a",
+              "reference": 0.371829,
+              "row_key": [
+                "different_user",
+                "100.000000",
+                "65.000000"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "response_boundary": {
+          "candidate_rows": 42,
+          "columns_match": true,
+          "exact_drift_accepted": true,
+          "exact_field_comparison": {
+            "match": false,
+            "mismatch_count": 4,
+            "mismatches": [
+              {
+                "candidate": "1",
+                "field": "a_eff",
+                "reference": "2",
+                "row_key": [
+                  "both",
+                  "34"
+                ]
+              },
+              {
+                "candidate": "0",
+                "field": "unlinkable",
+                "reference": "1",
+                "row_key": [
+                  "both",
+                  "34"
+                ]
+              },
+              {
+                "candidate": "1",
+                "field": "tau_priv",
+                "reference": "2",
+                "row_key": [
+                  "both",
+                  "34"
+                ]
+              },
+              {
+                "candidate": "3",
+                "field": "tau_priv",
+                "reference": "2",
+                "row_key": [
+                  "response_only",
+                  "38"
+                ]
+              }
+            ],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "alpha",
+            "a_eff",
+            "unlinkable",
+            "tau_priv"
+          ],
+          "exact_fields_match": false,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 252,
+            "max_abs_delta": 1.0,
+            "max_at": {
+              "candidate": 1.0,
+              "field": "a_eff",
+              "reference": 2.0,
+              "row_key": [
+                "both",
+                "34"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 42,
+          "score_delta": {
+            "fields_compared": 42,
+            "max_abs_delta": 0.008672000000000013,
+            "max_at": {
+              "candidate": 0.466667,
+              "field": "mu_alt",
+              "reference": 0.475339,
+              "row_key": [
+                "both",
+                "32"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "summary": {
+          "candidate_rows": 4,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "target_concealed_noise",
+            "target_response_noise",
+            "a_eff",
+            "h_priv",
+            "a_norm",
+            "unlinkable"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 32,
+            "max_abs_delta": 0.0018740000000000423,
+            "max_at": {
+              "candidate": 0.35,
+              "field": "mu_ue_a",
+              "reference": 0.351874,
+              "row_key": [
+                "different_user",
+                "leaky"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 4,
+          "score_delta": {
+            "fields_compared": 8,
+            "max_abs_delta": 0.0018740000000000423,
+            "max_at": {
+              "candidate": 0.35,
+              "field": "mu_ue_a",
+              "reference": 0.351874,
+              "row_key": [
+                "different_user",
+                "leaky"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "trace": {
+          "candidate_rows": 20,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "session",
+            "step_name",
+            "step_class",
+            "visible_class",
+            "a_eff",
+            "h_priv",
+            "a_norm",
+            "unlinkable"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 320,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.777778,
+              "field": "mu_ue_a",
+              "reference": 0.784,
+              "row_key": [
+                "different_user",
+                "7"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 20,
+          "score_delta": {
+            "fields_compared": 40,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.777778,
+              "field": "mu_ue_a",
+              "reference": 0.784,
+              "row_key": [
+                "different_user",
+                "7"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        }
+      },
+      "transitions": {
+        "all_match": false,
+        "alpha_sensitivity_transitions": {
+          "candidate": {
+            "both": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.40",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ],
+            "concealed_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "5",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.40",
+                "tau_priv": "4",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.50",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.65",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "public_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "-1",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.50",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ]
+          },
+          "match": false,
+          "reference": {
+            "both": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.40",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ],
+            "concealed_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "5",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.40",
+                "tau_priv": "4",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.50",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.65",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "public_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "-1",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.45",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ]
+          }
+        },
+        "required_pass": true,
+        "response_boundary_transitions": {
+          "candidate": {
+            "both": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "27",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "38",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              }
+            ]
+          },
+          "match": false,
+          "reference": {
+            "both": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "34",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "27",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "39",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              }
+            ]
+          }
+        },
+        "trace_first_failures": {
+          "candidate": {
+            "different_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            },
+            "same_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            }
+          },
+          "match": true,
+          "reference": {
+            "different_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            },
+            "same_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            }
+          }
+        },
+        "trace_metric_transitions": {
+          "candidate": {
+            "different_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ],
+            "same_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ]
+          },
+          "match": true,
+          "reference": {
+            "different_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ],
+            "same_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "ablation_verdicts_match": true,
+      "budgets_match": true,
+      "candidate": "lvl255_d4",
+      "core_invariants_pass": true,
+      "factor": "sigma_decimals",
+      "fixed": {
+        "membership_levels": 255
+      },
+      "grid_efficacy": {
+        "detail": "not required for this edge",
+        "max_core_score_delta": 0.0,
+        "pass": true,
+        "required": false
+      },
+      "pass": true,
+      "reference": "lvl255_d2",
+      "sensitivity_drift_detected": false,
+      "sensitivity_structure_pass": true,
+      "summary_verdicts_match": true,
+      "tables": {
+        "ablation_budget": {
+          "candidate_rows": 8,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "target_concealed_noise",
+            "target_response_noise",
+            "max_sessions",
+            "tau_priv",
+            "final_session",
+            "a_eff_final",
+            "h_priv_final",
+            "a_norm_final",
+            "unlinkable_final"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 88,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 1.0,
+              "field": "a_eff_final",
+              "reference": 1.0,
+              "row_key": [
+                "different_user",
+                "both"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 8,
+          "score_delta": {
+            "fields_compared": 16,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 0.351874,
+              "field": "mu_ue_a",
+              "reference": 0.351874,
+              "row_key": [
+                "different_user",
+                "both"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "ablation_summary": {
+          "candidate_rows": 8,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "target_concealed_noise",
+            "target_response_noise",
+            "a_eff",
+            "h_priv",
+            "a_norm",
+            "unlinkable"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 64,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 1.0,
+              "field": "a_eff",
+              "reference": 1.0,
+              "row_key": [
+                "different_user",
+                "both"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 8,
+          "score_delta": {
+            "fields_compared": 16,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 0.351874,
+              "field": "mu_ue_a",
+              "reference": 0.351874,
+              "row_key": [
+                "different_user",
+                "both"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "alpha_sensitivity": {
+          "candidate_rows": 32,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "a_eff",
+            "unlinkable",
+            "tau_priv"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 160,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 2.0,
+              "field": "a_eff",
+              "reference": 2.0,
+              "row_key": [
+                "both",
+                "0.35"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 32,
+          "score_delta": {
+            "fields_compared": 32,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 0.351874,
+              "field": "mu_alt",
+              "reference": 0.351874,
+              "row_key": [
+                "both",
+                "0.35"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "budget": {
+          "candidate_rows": 18,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "max_sessions",
+            "tau_priv",
+            "final_session",
+            "a_eff_final",
+            "h_priv_final",
+            "a_norm_final",
+            "unlinkable_final"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 198,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 1.0,
+              "field": "a_eff_final",
+              "reference": 1.0,
+              "row_key": [
+                "different_user",
+                "100.000000",
+                "65.000000"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 18,
+          "score_delta": {
+            "fields_compared": 36,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 0.371829,
+              "field": "mu_ue_a",
+              "reference": 0.371829,
+              "row_key": [
+                "different_user",
+                "100.000000",
+                "65.000000"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "response_boundary": {
+          "candidate_rows": 42,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "alpha",
+            "a_eff",
+            "unlinkable",
+            "tau_priv"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 252,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 1.0,
+              "field": "a_eff",
+              "reference": 1.0,
+              "row_key": [
+                "both",
+                "20"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 42,
+          "score_delta": {
+            "fields_compared": 42,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 0.20989,
+              "field": "mu_alt",
+              "reference": 0.20989,
+              "row_key": [
+                "both",
+                "20"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "summary": {
+          "candidate_rows": 4,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "target_concealed_noise",
+            "target_response_noise",
+            "a_eff",
+            "h_priv",
+            "a_norm",
+            "unlinkable"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 32,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 1.0,
+              "field": "a_eff",
+              "reference": 1.0,
+              "row_key": [
+                "different_user",
+                "leaky"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 4,
+          "score_delta": {
+            "fields_compared": 8,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 0.351874,
+              "field": "mu_ue_a",
+              "reference": 0.351874,
+              "row_key": [
+                "different_user",
+                "leaky"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "trace": {
+          "candidate_rows": 20,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "session",
+            "step_name",
+            "step_class",
+            "visible_class",
+            "a_eff",
+            "h_priv",
+            "a_norm",
+            "unlinkable"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 320,
+            "max_abs_delta": 0.0045000000000001705,
+            "max_at": {
+              "candidate": 24.4745,
+              "field": "target_response_sigma",
+              "reference": 24.47,
+              "row_key": [
+                "different_user",
+                "10"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 20,
+          "score_delta": {
+            "fields_compared": 40,
+            "max_abs_delta": 0.0,
+            "max_at": {
+              "candidate": 1.0,
+              "field": "mu_ue_a",
+              "reference": 1.0,
+              "row_key": [
+                "different_user",
+                "1"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        }
+      },
+      "transitions": {
+        "all_match": true,
+        "alpha_sensitivity_transitions": {
+          "candidate": {
+            "both": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.40",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ],
+            "concealed_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "5",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.40",
+                "tau_priv": "4",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.50",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.65",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "public_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "-1",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.45",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ]
+          },
+          "match": true,
+          "reference": {
+            "both": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.40",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ],
+            "concealed_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "5",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.40",
+                "tau_priv": "4",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.50",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.65",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "public_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "-1",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.45",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ]
+          }
+        },
+        "required_pass": true,
+        "response_boundary_transitions": {
+          "candidate": {
+            "both": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "34",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "27",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "39",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              }
+            ]
+          },
+          "match": true,
+          "reference": {
+            "both": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "34",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "27",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "39",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              }
+            ]
+          }
+        },
+        "trace_first_failures": {
+          "candidate": {
+            "different_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            },
+            "same_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            }
+          },
+          "match": true,
+          "reference": {
+            "different_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            },
+            "same_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            }
+          }
+        },
+        "trace_metric_transitions": {
+          "candidate": {
+            "different_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ],
+            "same_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ]
+          },
+          "match": true,
+          "reference": {
+            "different_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ],
+            "same_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "ablation_verdicts_match": true,
+      "budgets_match": true,
+      "candidate": "lvl255_d4",
+      "core_invariants_pass": true,
+      "factor": "membership_levels",
+      "fixed": {
+        "sigma_decimals": 4
+      },
+      "grid_efficacy": {
+        "detail": "fixed-sigma membership-level edges must change at least one core privacy score",
+        "max_core_score_delta": 0.008343999999999963,
+        "pass": true,
+        "required": true
+      },
+      "pass": true,
+      "reference": "lvl101_d4",
+      "sensitivity_drift_detected": true,
+      "sensitivity_structure_pass": true,
+      "summary_verdicts_match": true,
+      "tables": {
+        "ablation_budget": {
+          "candidate_rows": 8,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "target_concealed_noise",
+            "target_response_noise",
+            "max_sessions",
+            "tau_priv",
+            "final_session",
+            "a_eff_final",
+            "h_priv_final",
+            "a_norm_final",
+            "unlinkable_final"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 88,
+            "max_abs_delta": 0.008343999999999963,
+            "max_at": {
+              "candidate": 0.466403,
+              "field": "mu_ue_a",
+              "reference": 0.474747,
+              "row_key": [
+                "different_user",
+                "concealed_only"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 8,
+          "score_delta": {
+            "fields_compared": 16,
+            "max_abs_delta": 0.008343999999999963,
+            "max_at": {
+              "candidate": 0.466403,
+              "field": "mu_ue_a",
+              "reference": 0.474747,
+              "row_key": [
+                "different_user",
+                "concealed_only"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "ablation_summary": {
+          "candidate_rows": 8,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "target_concealed_noise",
+            "target_response_noise",
+            "a_eff",
+            "h_priv",
+            "a_norm",
+            "unlinkable"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 64,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.784,
+              "field": "mu_ue_a",
+              "reference": 0.777778,
+              "row_key": [
+                "different_user",
+                "concealed_only"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 8,
+          "score_delta": {
+            "fields_compared": 16,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.784,
+              "field": "mu_ue_a",
+              "reference": 0.777778,
+              "row_key": [
+                "different_user",
+                "concealed_only"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "alpha_sensitivity": {
+          "candidate_rows": 32,
+          "columns_match": true,
+          "exact_drift_accepted": true,
+          "exact_field_comparison": {
+            "match": false,
+            "mismatch_count": 3,
+            "mismatches": [
+              {
+                "candidate": "1",
+                "field": "a_eff",
+                "reference": "2",
+                "row_key": [
+                  "response_only",
+                  "0.45"
+                ]
+              },
+              {
+                "candidate": "0",
+                "field": "unlinkable",
+                "reference": "1",
+                "row_key": [
+                  "response_only",
+                  "0.45"
+                ]
+              },
+              {
+                "candidate": "1",
+                "field": "tau_priv",
+                "reference": "2",
+                "row_key": [
+                  "response_only",
+                  "0.45"
+                ]
+              }
+            ],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "a_eff",
+            "unlinkable",
+            "tau_priv"
+          ],
+          "exact_fields_match": false,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 160,
+            "max_abs_delta": 1.0,
+            "max_at": {
+              "candidate": 1.0,
+              "field": "a_eff",
+              "reference": 2.0,
+              "row_key": [
+                "response_only",
+                "0.45"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 32,
+          "score_delta": {
+            "fields_compared": 32,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.784,
+              "field": "mu_alt",
+              "reference": 0.777778,
+              "row_key": [
+                "concealed_only",
+                "0.35"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "budget": {
+          "candidate_rows": 18,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "max_sessions",
+            "tau_priv",
+            "final_session",
+            "a_eff_final",
+            "h_priv_final",
+            "a_norm_final",
+            "unlinkable_final"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 198,
+            "max_abs_delta": 0.004534999999999956,
+            "max_at": {
+              "candidate": 0.371829,
+              "field": "mu_ue_a",
+              "reference": 0.376364,
+              "row_key": [
+                "different_user",
+                "100.000000",
+                "65.000000"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 18,
+          "score_delta": {
+            "fields_compared": 36,
+            "max_abs_delta": 0.004534999999999956,
+            "max_at": {
+              "candidate": 0.371829,
+              "field": "mu_ue_a",
+              "reference": 0.376364,
+              "row_key": [
+                "different_user",
+                "100.000000",
+                "65.000000"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "response_boundary": {
+          "candidate_rows": 42,
+          "columns_match": true,
+          "exact_drift_accepted": true,
+          "exact_field_comparison": {
+            "match": false,
+            "mismatch_count": 4,
+            "mismatches": [
+              {
+                "candidate": "2",
+                "field": "a_eff",
+                "reference": "1",
+                "row_key": [
+                  "both",
+                  "34"
+                ]
+              },
+              {
+                "candidate": "1",
+                "field": "unlinkable",
+                "reference": "0",
+                "row_key": [
+                  "both",
+                  "34"
+                ]
+              },
+              {
+                "candidate": "2",
+                "field": "tau_priv",
+                "reference": "1",
+                "row_key": [
+                  "both",
+                  "34"
+                ]
+              },
+              {
+                "candidate": "2",
+                "field": "tau_priv",
+                "reference": "3",
+                "row_key": [
+                  "response_only",
+                  "38"
+                ]
+              }
+            ],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "alpha",
+            "a_eff",
+            "unlinkable",
+            "tau_priv"
+          ],
+          "exact_fields_match": false,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 252,
+            "max_abs_delta": 1.0,
+            "max_at": {
+              "candidate": 2.0,
+              "field": "a_eff",
+              "reference": 1.0,
+              "row_key": [
+                "both",
+                "34"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 42,
+          "score_delta": {
+            "fields_compared": 42,
+            "max_abs_delta": 0.008672000000000013,
+            "max_at": {
+              "candidate": 0.475339,
+              "field": "mu_alt",
+              "reference": 0.466667,
+              "row_key": [
+                "both",
+                "32"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "summary": {
+          "candidate_rows": 4,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "target_concealed_noise",
+            "target_response_noise",
+            "a_eff",
+            "h_priv",
+            "a_norm",
+            "unlinkable"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 32,
+            "max_abs_delta": 0.0018740000000000423,
+            "max_at": {
+              "candidate": 0.351874,
+              "field": "mu_ue_a",
+              "reference": 0.35,
+              "row_key": [
+                "different_user",
+                "leaky"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 4,
+          "score_delta": {
+            "fields_compared": 8,
+            "max_abs_delta": 0.0018740000000000423,
+            "max_at": {
+              "candidate": 0.351874,
+              "field": "mu_ue_a",
+              "reference": 0.35,
+              "row_key": [
+                "different_user",
+                "leaky"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        },
+        "trace": {
+          "candidate_rows": 20,
+          "columns_match": true,
+          "exact_drift_accepted": false,
+          "exact_field_comparison": {
+            "match": true,
+            "mismatch_count": 0,
+            "mismatches": [],
+            "mismatches_truncated": 0
+          },
+          "exact_fields": [
+            "hidden_subscriber",
+            "session",
+            "step_name",
+            "step_class",
+            "visible_class",
+            "a_eff",
+            "h_priv",
+            "a_norm",
+            "unlinkable"
+          ],
+          "exact_fields_match": true,
+          "extra_keys": [],
+          "keys_match": true,
+          "missing_keys": [],
+          "numeric_delta": {
+            "fields_compared": 320,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.784,
+              "field": "mu_ue_a",
+              "reference": 0.777778,
+              "row_key": [
+                "different_user",
+                "7"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "pass": true,
+          "reference_rows": 20,
+          "score_delta": {
+            "fields_compared": 40,
+            "max_abs_delta": 0.006222000000000061,
+            "max_at": {
+              "candidate": 0.784,
+              "field": "mu_ue_a",
+              "reference": 0.777778,
+              "row_key": [
+                "different_user",
+                "7"
+              ]
+            },
+            "non_finite_mismatches": 0
+          },
+          "structure_pass": true
+        }
+      },
+      "transitions": {
+        "all_match": false,
+        "alpha_sensitivity_transitions": {
+          "candidate": {
+            "both": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.40",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ],
+            "concealed_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "5",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.40",
+                "tau_priv": "4",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.50",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.65",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "public_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "-1",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.45",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ]
+          },
+          "match": false,
+          "reference": {
+            "both": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.40",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ],
+            "concealed_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "5",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.40",
+                "tau_priv": "4",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.50",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "alpha": "0.65",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "public_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "-1",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "2",
+                "alpha": "0.35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "alpha": "0.50",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              }
+            ]
+          }
+        },
+        "required_pass": true,
+        "response_boundary_transitions": {
+          "candidate": {
+            "both": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "34",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "27",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "39",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              }
+            ]
+          },
+          "match": false,
+          "reference": {
+            "both": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "35",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              }
+            ],
+            "response_only": [
+              {
+                "a_eff": "1",
+                "response_noise": "20",
+                "tau_priv": "1",
+                "unlinkable": "0"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "27",
+                "tau_priv": "2",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "2",
+                "response_noise": "38",
+                "tau_priv": "3",
+                "unlinkable": "1"
+              }
+            ]
+          }
+        },
+        "trace_first_failures": {
+          "candidate": {
+            "different_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            },
+            "same_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            }
+          },
+          "match": true,
+          "reference": {
+            "different_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            },
+            "same_user": {
+              "step": "9",
+              "step_name": "s2_leak_response"
+            }
+          }
+        },
+        "trace_metric_transitions": {
+          "candidate": {
+            "different_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ],
+            "same_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ]
+          },
+          "match": true,
+          "reference": {
+            "different_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ],
+            "same_user": [
+              {
+                "a_eff": "2",
+                "step": "1",
+                "unlinkable": "1"
+              },
+              {
+                "a_eff": "1",
+                "step": "9",
+                "unlinkable": "0"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "configs": [
+    [
+      101,
+      2
+    ],
+    [
+      255,
+      2
+    ],
+    [
+      101,
+      4
+    ],
+    [
+      255,
+      4
+    ]
+  ],
+  "fixed_factor_edges": [
+    {
+      "candidate": "lvl255_d2",
+      "factor": "membership_levels",
+      "fixed": {
+        "sigma_decimals": 2
+      },
+      "reference": "lvl101_d2"
+    },
+    {
+      "candidate": "lvl101_d4",
+      "factor": "sigma_decimals",
+      "fixed": {
+        "membership_levels": 101
+      },
+      "reference": "lvl101_d2"
+    },
+    {
+      "candidate": "lvl255_d4",
+      "factor": "sigma_decimals",
+      "fixed": {
+        "membership_levels": 255
+      },
+      "reference": "lvl255_d2"
+    },
+    {
+      "candidate": "lvl255_d4",
+      "factor": "membership_levels",
+      "fixed": {
+        "sigma_decimals": 4
+      },
+      "reference": "lvl101_d4"
+    }
+  ],
+  "selection": {
+    "levels": [
+      101,
+      255
+    ],
+    "mode": "cartesian",
+    "sigma_decimals": [
+      2,
+      4
+    ]
+  },
+  "status": "pass"
+}

@@ -1,0 +1,47 @@
+name: checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  property:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout FDY-privacy
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate public file set
+        run: python3 scripts/check_public_repo.py
+      - name: Run property checks
+        run: python3 tests/run_reduced_5gaka_property.py
+
+  full:
+    if: ${{ vars.FDY_REPO != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout FDY-privacy
+        uses: actions/checkout@v4
+        with:
+          path: FDY-privacy
+      - name: Checkout FDY
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.FDY_REPO }}
+          path: FDY
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Python dependency
+        working-directory: FDY-privacy
+        run: python3 -m pip install -r requirements.txt
+      - name: Run full local check stack
+        working-directory: FDY-privacy
+        run: python3 verify/run_all_checks.py

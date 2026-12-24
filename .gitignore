@@ -1,0 +1,79 @@
+# Private research material (kept locally, never published)
+/paper/
+/notes/
+/docs/Articles/
+/article/
+/articles/
+/manuscript/
+/drafts/
+/private/
+/reviews/
+/submissions/
+*.pdf
+*.tex
+*.bib
+*.doc
+*.docx
+*.odt
+*.rtf
+
+# Credentials and key material
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Local environments and editor state
+/.venv/
+/.vscode/
+/.idea/
+/.agents/
+/.codex/
+.DS_Store
+Thumbs.db
+
+# Python caches and packaging output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Native build output
+*.o
+*.a
+*.so
+*.dylib
+*.dSYM/
+/tests/bin/
+
+# Generated model-checker output
+/models/generated/
+/results/bin/
+/results/logs/
+/results/.cache/
+/results/.matplotlib/
+/results/baseline/
+/results/tmp*/
+/verify/results/
+
+# LaTeX and other generated logs
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+texput.log

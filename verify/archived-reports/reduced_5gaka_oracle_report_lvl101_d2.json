@@ -1,0 +1,9 @@
+{
+  "map_quantization_witness": true,
+  "mismatches": [],
+  "quantization_witness": true,
+  "rows_checked": 20,
+  "status": "pass",
+  "suffix": "lvl101_d2",
+  "trace": "FDY-privacy/results/tables/reduced_5gaka_trace_lvl101_d2.csv"
+}

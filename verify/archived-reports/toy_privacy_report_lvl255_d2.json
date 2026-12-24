@@ -1,0 +1,473 @@
+{
+  "checks": [
+    {
+      "name": "trace:row_count",
+      "passed": true,
+      "values": {
+        "actual": 6
+      }
+    },
+    {
+      "name": "budget:row_count",
+      "passed": true,
+      "values": {
+        "actual": 11
+      }
+    },
+    {
+      "name": "trace:oracle:1",
+      "passed": true,
+      "values": {
+        "actual": [
+          0.92126,
+          1.0,
+          0.956693,
+          0.606299
+        ],
+        "expected": [
+          0.9212598425196851,
+          1.0,
+          0.9566929133858267,
+          0.6062992125984252
+        ]
+      }
+    },
+    {
+      "name": "trace:metrics:1",
+      "passed": true,
+      "values": {
+        "hartley": 2.0,
+        "normalized": 1.0,
+        "support": 4
+      }
+    },
+    {
+      "name": "trace:oracle:2",
+      "passed": true,
+      "values": {
+        "actual": [
+          0.983871,
+          1.0,
+          0.790323,
+          0.233871
+        ],
+        "expected": [
+          0.9838709677419354,
+          1.0,
+          0.7903225806451613,
+          0.2338709677419355
+        ]
+      }
+    },
+    {
+      "name": "trace:metrics:2",
+      "passed": true,
+      "values": {
+        "hartley": 1.584962500721156,
+        "normalized": 0.792481250360578,
+        "support": 3
+      }
+    },
+    {
+      "name": "trace:oracle:3",
+      "passed": true,
+      "values": {
+        "actual": [
+          1.0,
+          0.876,
+          0.448,
+          0.024
+        ],
+        "expected": [
+          1.0,
+          0.876,
+          0.44799999999999995,
+          0.024
+        ]
+      }
+    },
+    {
+      "name": "trace:metrics:3",
+      "passed": true,
+      "values": {
+        "hartley": 1.0,
+        "normalized": 0.5,
+        "support": 2
+      }
+    },
+    {
+      "name": "trace:oracle:4",
+      "passed": true,
+      "values": {
+        "actual": [
+          1.0,
+          0.642857,
+          0.126984,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.6428571428571428,
+          0.12698412698412698,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "trace:metrics:4",
+      "passed": true,
+      "values": {
+        "hartley": 1.0,
+        "normalized": 0.5,
+        "support": 2
+      }
+    },
+    {
+      "name": "trace:oracle:5",
+      "passed": true,
+      "values": {
+        "actual": [
+          1.0,
+          0.29249,
+          0.003953,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.2924901185770751,
+          0.003952569169960474,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "trace:metrics:5",
+      "passed": true,
+      "values": {
+        "hartley": 0.0,
+        "normalized": 0.0,
+        "support": 1
+      }
+    },
+    {
+      "name": "trace:oracle:6",
+      "passed": true,
+      "values": {
+        "actual": [
+          1.0,
+          0.031621,
+          0.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.03162055335968379,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "trace:metrics:6",
+      "passed": true,
+      "values": {
+        "hartley": 0.0,
+        "normalized": 0.0,
+        "support": 1
+      }
+    },
+    {
+      "name": "budget:oracle:120.000000",
+      "passed": true,
+      "values": {
+        "actual": [
+          1.0,
+          0.486166
+        ],
+        "expected": [
+          1.0,
+          0.4861660079051383
+        ]
+      }
+    },
+    {
+      "name": "budget:metrics:120.000000",
+      "passed": true,
+      "values": {
+        "hartley": 0.0,
+        "normalized": 0.0,
+        "support": 1
+      }
+    },
+    {
+      "name": "budget:oracle:90.000000",
+      "passed": true,
+      "values": {
+        "actual": [
+          1.0,
+          0.466403
+        ],
+        "expected": [
+          1.0,
+          0.466403162055336
+        ]
+      }
+    },
+    {
+      "name": "budget:metrics:90.000000",
+      "passed": true,
+      "values": {
+        "hartley": 0.0,
+        "normalized": 0.0,
+        "support": 1
+      }
+    },
+    {
+      "name": "budget:oracle:70.000000",
+      "passed": true,
+      "values": {
+        "actual": [
+          1.0,
+          0.440476
+        ],
+        "expected": [
+          1.0,
+          0.44047619047619047
+        ]
+      }
+    },
+    {
+      "name": "budget:metrics:70.000000",
+      "passed": true,
+      "values": {
+        "hartley": 0.0,
+        "normalized": 0.0,
+        "support": 1
+      }
+    },
+    {
+      "name": "budget:oracle:60.000000",
+      "passed": true,
+      "values": {
+        "actual": [
+          1.0,
+          0.312253
+        ],
+        "expected": [
+          1.0,
+          0.31225296442687744
+        ]
+      }
+    },
+    {
+      "name": "budget:metrics:60.000000",
+      "passed": true,
+      "values": {
+        "hartley": 0.0,
+        "normalized": 0.0,
+        "support": 1
+      }
+    },
+    {
+      "name": "budget:oracle:50.000000",
+      "passed": true,
+      "values": {
+        "actual": [
+          1.0,
+          0.442688
+        ],
+        "expected": [
+          1.0,
+          0.4426877470355731
+        ]
+      }
+    },
+    {
+      "name": "budget:metrics:50.000000",
+      "passed": true,
+      "values": {
+        "hartley": 0.0,
+        "normalized": 0.0,
+        "support": 1
+      }
+    },
+    {
+      "name": "budget:oracle:40.000000",
+      "passed": true,
+      "values": {
+        "actual": [
+          1.0,
+          0.27668
+        ],
+        "expected": [
+          1.0,
+          0.2766798418972332
+        ]
+      }
+    },
+    {
+      "name": "budget:metrics:40.000000",
+      "passed": true,
+      "values": {
+        "hartley": 0.0,
+        "normalized": 0.0,
+        "support": 1
+      }
+    },
+    {
+      "name": "budget:oracle:30.000000",
+      "passed": true,
+      "values": {
+        "actual": [
+          1.0,
+          0.102767
+        ],
+        "expected": [
+          1.0,
+          0.10276679841897234
+        ]
+      }
+    },
+    {
+      "name": "budget:metrics:30.000000",
+      "passed": true,
+      "values": {
+        "hartley": 0.0,
+        "normalized": 0.0,
+        "support": 1
+      }
+    },
+    {
+      "name": "budget:oracle:25.000000",
+      "passed": true,
+      "values": {
+        "actual": [
+          1.0,
+          0.035433
+        ],
+        "expected": [
+          1.0,
+          0.03543307086614173
+        ]
+      }
+    },
+    {
+      "name": "budget:metrics:25.000000",
+      "passed": true,
+      "values": {
+        "hartley": 0.0,
+        "normalized": 0.0,
+        "support": 1
+      }
+    },
+    {
+      "name": "budget:oracle:20.000000",
+      "passed": true,
+      "values": {
+        "actual": [
+          1.0,
+          0.007874
+        ],
+        "expected": [
+          1.0,
+          0.007874015748031496
+        ]
+      }
+    },
+    {
+      "name": "budget:metrics:20.000000",
+      "passed": true,
+      "values": {
+        "hartley": 0.0,
+        "normalized": 0.0,
+        "support": 1
+      }
+    },
+    {
+      "name": "budget:oracle:15.000000",
+      "passed": true,
+      "values": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "budget:metrics:15.000000",
+      "passed": true,
+      "values": {
+        "hartley": 0.0,
+        "normalized": 0.0,
+        "support": 1
+      }
+    },
+    {
+      "name": "budget:oracle:10.000000",
+      "passed": true,
+      "values": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "budget:metrics:10.000000",
+      "passed": true,
+      "values": {
+        "hartley": 0.0,
+        "normalized": 0.0,
+        "support": 1
+      }
+    },
+    {
+      "name": "budget:tau_monotone",
+      "passed": true,
+      "values": {
+        "finite_taus": [
+          5,
+          3,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "grid_non_vacuity",
+      "passed": true,
+      "values": {
+        "detail": "at least one normalized map differs from its continuous control"
+      }
+    }
+  ],
+  "configuration": {
+    "levels": 255,
+    "sigma_decimals": 2
+  },
+  "files": {
+    "budget": "FDY-privacy/results/tables/toy_privacy_budget_lvl255_d2.csv",
+    "trace": "FDY-privacy/results/tables/toy_privacy_trace_lvl255_d2.csv"
+  },
+  "grid_quantization_witness": true,
+  "status": "pass",
+  "summary": {
+    "failed": 0,
+    "total": 38
+  }
+}
